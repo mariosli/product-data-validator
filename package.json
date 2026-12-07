@@ -1,0 +1,31 @@
+{
+  "name": "product-data-validator",
+  "version": "1.0.0",
+  "description": "Autonomous loop that validates product listings from Croatian webshops with rule checks, LLMs and evals.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mariosli/product-data-validator.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/mariosli/product-data-validator/issues"
+  },
+  "homepage": "https://github.com/mariosli/product-data-validator#readme",
+  "dependencies": {
+    "playwright": "^1.65.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
