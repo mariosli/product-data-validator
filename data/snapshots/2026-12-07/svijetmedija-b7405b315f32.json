@@ -1,0 +1,175 @@
+{
+  "shop": "svijetmedija",
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-redmi-a7-pro-4gb-128gb-dual-sim-zeleni/213494",
+  "fetchedAt": "2026-12-07T21:32:35.547Z",
+  "contentHash": "2554f91eba3bac4933970dbc71162c0a08adfda574db2bb7fb38a6677bc6b28c",
+  "jsonLd": {
+    "@type": "Product",
+    "@id": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-redmi-a7-pro-4gb-128gb-dual-sim-zeleni/213494#product",
+    "name": "Mobitel Smartphone Xiaomi Redmi A7 Pro 4GB 128GB dual SIM - zeleni",
+    "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-redmi-a7-pro-4gb-128gb-dual-sim-zeleni/213494",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-redmi-a7-pro-4gb-128gb-dual-sim-zeleni/213494",
+      "priceCurrency": "EUR",
+      "price": "163.99",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition",
+      "seller": {
+        "@id": "https://www.svijet-medija.hr/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "HR"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": "5.00",
+          "currency": "EUR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "HR"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 1,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 3,
+            "unitCode": "DAY"
+          }
+        }
+      },
+      "availableDeliveryMethod": [
+        "https://schema.org/ParcelService",
+        "https://schema.org/OnSitePickup"
+      ]
+    },
+    "description": "Xiaomi A7 Pro 4/128GB je pouzdan i moderan pametni telefon. Opremljen 4 GB RAM-a i 128GB interne memorije (proširive microSD karticom), omogućuje stabilan rad aplikacija te dovoljno prostora za fotografije, videozapise i datoteke. Veliki zaslon visoke rezolucije pruža ugodno iskustvo gledanja sadržaja, dok snažna baterija osigurava dugotrajnu autonomiju tijekom cijelog dana. Zahvaljujući optimiziranom procesoru, uređaj je idealan za surfanje, društvene mreže i osnovni multitasking, a napredni sustav kamera omogućuje snimanje kvalitetnih fotografija u različitim uvjetima. Moderan i elegantan dizajn čini ga praktičnim i atraktivnim izborom za korisnike koji traže funkcionalan i pristupačan smartphone za svakodnevne potrebe.",
+    "image": [
+      "https://images.svijet-medija.hr/img/213494-154/Xiaomi Redmi A7 Pro 4GB 128GB dual SIM - zeleni_1.jpg",
+      "https://images.svijet-medija.hr/img/213494-154/Xiaomi Redmi A7 Pro 4GB 128GB dual SIM - zeleni_2.jpg",
+      "https://images.svijet-medija.hr/img/213494-154/Xiaomi Redmi A7 Pro 4GB 128GB dual SIM - zeleni_3.jpg",
+      "https://images.svijet-medija.hr/img/213494-154/Xiaomi Redmi A7 Pro 4GB 128GB dual SIM - zeleni_4.jpg",
+      "https://images.svijet-medija.hr/img/213494-154/Xiaomi Redmi A7 Pro 4GB 128GB dual SIM - zeleni_5.jpg"
+    ],
+    "sku": "213494-154",
+    "gtin13": "6932554493288",
+    "brand": {
+      "@type": "Brand",
+      "name": "Xiaomi"
+    },
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "Ekran",
+        "value": "6,9\""
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Rezolucija",
+        "value": "1600x720"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Dual SIM support",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU tip",
+        "value": "Octa-Core"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU model",
+        "value": "2 x Cortex-A75 + 6 x Cortex-A55"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU brzina",
+        "value": "2 x 1.8 GHz + 6 x 1.6 GHz"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "RAM",
+        "value": "4 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Operativni sustav",
+        "value": "Android"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Verzija Operativnog sustava",
+        "value": "Android 16"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Grafika",
+        "value": "Mali-G57 MP1"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interna memorija",
+        "value": "128 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Kamera",
+        "value": "13 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Prednja kamera",
+        "value": "8 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "GPS",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "WLAN",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Bluetooth",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "USB",
+        "value": "USB Type-C"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Ulaz za memorijske kartice",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Boja",
+        "value": "Zelena"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Dimenzije (ŠxVxD)",
+        "value": "171,6 x 79,5 x 8,2 mm"
+      }
+    ]
+  },
+  "text": "Privola Pojedinosti O kolačićima Ova web-stranica koristi kolačiće Kolačiće upotrebljavamo kako bismo personalizirali sadržaj i oglase, omogućili značajke društvenih medija i analizirali promet. Isto tako, podatke o vašoj upotrebi naše web-lokacije dijelimo s partnerima za društvene medije, oglašavanje i analizu, a oni ih mogu kombinirati s drugim podacima koje ste im pružili ili koje su prikupili dok ste upotrebljavali njihove usluge. Odabir pristanka Nužni Za postavke Statistički Marketinški Uskrati Dopusti selektiranje Dopusti sve Skoči na glavni sadržaj Top menu Načini plaćanja Poslovnice Dostava Servis SmPRO O nama webshop 01 6399 222 Usporedi Favorit Prijava 0 Informatika i ured Kućna elektronika Kućanski aparati Satovi, Auto i mobilnost Gaming, igračke i dronovi BRAND SHOPOVI Akcije i novosti Početna Mobiteli Mobitel Smartphone Xiaomi Redmi A7 Pro 4GB 128GB dual SIM - zeleni Mobitel Smartphone Xiaomi Redmi A7 Pro 4GB 128GB dual SIM - zeleni 6,9\" 1600x720 Octa-Core 2 x Cortex-A75 + 6 x Cortex-A55 2 x 1.8 GHz + 6 x 1.6 GHz 4 GB Uz promo kod jednokratno3 ostvarite 3% popusta za jednokratna plaćanja. BEST PRICE -6,28% 163,99 € Ušteda: 11,00 € Redovna cijena: 174,99 € Najniža cijena tijekom razdoblja od 30 dana prije provođenja posebnog oblika prodaje. Bazna cijena: 153,99€ na dan 10.09.2026 Za dodatni popust u košarici unesite jedan promo kod: JEDNOKRATNO3 -3% Ušteda 4,92 € Kopiraj kod Obročno plaćanje: 3 x 54,66€ | 6 x 27,33€ | 12 x 13,67€ Dodaj u košaricu Usporedi Favorit Raspoloživost: Raspoloživo odmah! Prikaži raspoloživost po poslovnicama Brend: Xiaomi Kataloški broj: Redmi A5 Pro 4GB 128GB zeleni Šifra art.: 213494 Informacijski list: (Informacijski list) Jamstvo: 24 mjeseca Vaša prava iz zakonskog jamstva Pogodnosti: Promo kod jednokratno3 −3% Preuzimanje u poslovnici Best Price Dostava: 5.00€( bez obzira na količinu ) (0) Napiši recenziju Zadnji put osvježeno: 07-12-2026 20:30:01 OPIS OPIS PROIZVODA Xiaomi A7 Pro 4/128GB je pouzdan i moderan pametni telefon. Opremljen 4 GB RAM-a i 128GB interne memorije (proširive microSD karticom), omogućuje stabilan rad aplikacija te dovoljno prostora za fotografije, videozapise i datoteke. Veliki zaslon visoke rezolucije pruža ugodno iskustvo gledanja sadržaja, dok snažna baterija osigurava dugotrajnu autonomiju tijekom cijelog dana. Zahvaljujući optimiziranom procesoru, uređaj je idealan za surfanje, društvene mreže i osnovni multitasking, a napredni sustav kamera omogućuje snimanje kvalitetnih fotografija u različitim uvjetima. Moderan i elegantan dizajn čini ga praktičnim i atraktivnim izborom za korisnike koji traže funkcionalan i pristupačan smartphone za svakodnevne potrebe. ZAŠTO OVAJ MODEL ZAŠTO ODABRATI OVAJ PROIZVOD? Ekran 6,9\" Rezolucija 1600x720 Dual SIM support Da CPU tip Octa-Core CPU model 2 x Cortex-A75 + 6 x Cortex-A55 CPU brzina 2 x 1.8 GHz + 6 x 1.6 GHz RAM 4 GB TEHNOLOGIJE KLJUČNE TEHNOLOGIJE I PREDNOSTI Bluetooth Da USB USB Type-C Ekran 6,9\" Rezolucija 1600x720 Dual SIM support Da CPU tip Octa-Core CPU model 2 x Cortex-A75 + 6 x Cortex-A55 CPU brzina 2 x 1.8 GHz + 6 x 1.6 GHz DETALJNE TEHNIČKE SPECIFIKACIJE Ekran 6,9\" Rezolucija 1600x720 Dual SIM support Da CPU tip Octa-Core CPU model 2 x Cortex-A75 + 6 x Cortex-A55 CPU brzina 2 x 1.8 GHz + 6 x 1.6 GHz RAM 4 GB Operativni sustav Android Verzija Operativnog sustava Android 16 Grafika Mali-G57 MP1 Interna memorija 128 GB Kamera 13 MP Prednja kamera 8 MP GPS Da WLAN Da Bluetooth Da USB USB Type-C Ulaz za memorijske kartice Da NFC Ne Boja Zelena Dimenzije (ŠxVxD) 171,6 x 79,5 x 8,2 mm Težina 208 g Razlučivost kamere Mobilni internet (WWAN) Link na stranicu proizvođača link PITANJA ČESTO POSTAVLJANA PITANJA Mogu li preuzeti proizvod u poslovnici? Da. Preuzimanje u poslovnici je besplatno. Odaberite poslovnicu pri naručivanju; termin ovisi o raspoloživosti na toj lokaciji. Poslovnice Kolika je cijena dostave? Je li Mobitel Smartphone Xiaomi Redmi A7 Pro 4GB 128GB dual SIM - zeleni raspoloživ? Koja je šifra artikla? Kolika je trenutna cijena? Kako mogu vratiti proizvod? RECENZIJE Kako biste ostavili recenziju, molimo prijavite se NEWSLETTER Saznaj novosti i pogodnosti iz Svijeta medija! SVIJET MEDIJA D.O.O Podaci o tvrtki O nama Poslovanje Partnerstva Misija i vizija SmPRO Zaposli se u Svijetu medija UVJETI PRODAJE Privatnost i zaštita Uvjeti i pravila poslovanja Servis Newsletter Nagradni natječaji KAKO KUPOVATI Cijenik Načini dostave Načini plaćanja Raskid Ugovora POSLOVNICE I KONTAKT Poslovnice PRATITE NAS NAČINI PLAĆANJA mogućnost plaćanja do 24 rata saznaj više Sve navedene cijene su sa uračunatim PDV-om. Svijet Medija pokušava biti što precizniji u opisu proizvoda, ali ipak ne može garantirati da su opis, slika i tehnički podaci proizvoda u potpunosti točni. Copyright© 1994-2026 Svijet Medija d.o.o"
+}

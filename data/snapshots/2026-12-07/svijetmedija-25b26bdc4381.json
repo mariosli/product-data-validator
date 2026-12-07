@@ -1,0 +1,176 @@
+{
+  "shop": "svijetmedija",
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-16-128gb-teal-myed3sxa/125860",
+  "fetchedAt": "2026-12-07T21:47:18.385Z",
+  "contentHash": "ef11a5afe9a9dd080eb9c69e1d3895ae34f15a01573029cc831621064d551286",
+  "jsonLd": {
+    "@type": "Product",
+    "@id": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-16-128gb-teal-myed3sxa/125860#product",
+    "name": "Mobitel Smartphone Apple iPhone 16 128GB - Teal (MYED3SX/A)",
+    "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-16-128gb-teal-myed3sxa/125860",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-16-128gb-teal-myed3sxa/125860",
+      "priceCurrency": "EUR",
+      "price": "969.99",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition",
+      "seller": {
+        "@id": "https://www.svijet-medija.hr/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "HR"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": "5.00",
+          "currency": "EUR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "HR"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 1,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 3,
+            "unitCode": "DAY"
+          }
+        }
+      },
+      "availableDeliveryMethod": [
+        "https://schema.org/ParcelService",
+        "https://schema.org/OnSitePickup"
+      ]
+    },
+    "description": "Kontrola kamere pruža vam jednostavan način brzog pristupa alatima kamere, poput zuma ili dubinske oštrine, kako biste brzo snimili savršenu fotografiju. Poboljšana ultra širokokutna kamera s automatskim fokusom omogućuje vam snimanje nevjerojatno detaljnih makro fotografija i videa. Koristite 48MP Fusion kameru za zapanjujuće visoko rezolutne slike i zoomirajte s 2x optičkom telefoto kamerom. Iznimno pametan čip A18 je dvije generacije ispred čipa A16 Bionic u iPhoneu 15. Omogućuje napredne funkcije za fotografiju i video te podržava igranje igara na razini konzole, s iznimnom energetskom učinkovitošću. Donosi veliko povećanje trajanja baterije s do 22 sata reprodukcije videozapisa. Punite ga putem USB-C ili pričvrstite MagSafe punjač za brže bežično punjenje. iPhone 16 ima čvrst dizajn od aluminija aeronautičke kvalitete. Izuzetno je izdržljiv s najnovijom generacijom Ceramic Shield materijala koji je 2x čvršći od bilo kojeg stakla na pametnom telefonu. S iOS 18 možete obojiti ikone početnog zaslona bilo kojom bojom. Brže pronađite svoje omiljene fotografije u redizajniranoj aplikaciji Fotografije. Dodajte razigrane, animirane efekte bilo kojoj riječi, frazi ili emojiju u iMessage. Zahvaljujući otkrivanju sudara, iPhone može prepoznati tešku prometnu nesreću i pozvati pomoć ako to sami ne možete učiniti.",
+    "image": [
+      "https://images.svijet-medija.hr/img/125860-154/Apple iPhone 16 Teal.jpg",
+      "https://images.svijet-medija.hr/img/125860-154/Apple iPhone 16 Teal (1).jpg",
+      "https://images.svijet-medija.hr/img/125860-154/Apple iPhone 16 Teal (2).jpg",
+      "https://images.svijet-medija.hr/img/125860-154/Apple iPhone 16 Teal (3).jpg",
+      "https://images.svijet-medija.hr/img/125860-154/Apple iPhone 16 Teal (4).jpg",
+      "https://images.svijet-medija.hr/img/125860-154/Apple iPhone 16 Teal (5).jpg"
+    ],
+    "sku": "125860-154",
+    "gtin12": "195949822650",
+    "brand": {
+      "@type": "Brand",
+      "name": "Apple"
+    },
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "Ekran",
+        "value": "6,1\""
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Rezolucija",
+        "value": "2556 x 1179"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Dual SIM support",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU tip",
+        "value": "Hexa-Core"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Operativni sustav",
+        "value": "iOS"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Verzija Operativnog sustava",
+        "value": "iOS 18"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Grafika",
+        "value": "Apple GPU"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interna memorija",
+        "value": "128 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Kamera",
+        "value": "48 MP + 12 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Prednja kamera",
+        "value": "12 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Mobilni internet (WWAN)",
+        "value": "5G"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "GPS",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "WLAN",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Bluetooth",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "USB",
+        "value": "USB Type-C"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "NFC",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Boja",
+        "value": "Zelena"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Dimenzije (ŠxVxD)",
+        "value": "147,6 x 71,6 x 7,8 mm"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Težina",
+        "value": "170 g"
+      }
+    ]
+  },
+  "text": "Privola Pojedinosti O kolačićima Ova web-stranica koristi kolačiće Kolačiće upotrebljavamo kako bismo personalizirali sadržaj i oglase, omogućili značajke društvenih medija i analizirali promet. Isto tako, podatke o vašoj upotrebi naše web-lokacije dijelimo s partnerima za društvene medije, oglašavanje i analizu, a oni ih mogu kombinirati s drugim podacima koje ste im pružili ili koje su prikupili dok ste upotrebljavali njihove usluge. Odabir pristanka Nužni Za postavke Statistički Marketinški Uskrati Dopusti selektiranje Dopusti sve Skoči na glavni sadržaj Top menu Načini plaćanja Poslovnice Dostava Servis SmPRO O nama webshop 01 6399 222 Usporedi Favorit Prijava 0 Informatika i ured Kućna elektronika Kućanski aparati Satovi, Auto i mobilnost Gaming, igračke i dronovi BRAND SHOPOVI Akcije i novosti Početna Mobiteli Mobitel Smartphone Apple iPhone 16 128GB - Teal (MYED3SX/A) Previous Next Mobitel Smartphone Apple iPhone 16 128GB - Teal (MYED3SX/A) 6,1\" 2556 x 1179 Hexa-Core 8 GB iOS iOS 18 Uz promo kod jednokratno3 ostvarite 3% popusta za jednokratna plaćanja. BEST PRICE -13,39% 969,99 € Ušteda: 150,00 € Redovna cijena: 1.119,99 € Najniža cijena tijekom razdoblja od 30 dana prije provođenja posebnog oblika prodaje. Bazna cijena: 939,99€ na dan 10.09.2026 Za dodatni popust u košarici unesite jedan promo kod: JEDNOKRATNO3 -3% Ušteda 29,10 € Kopiraj kod Obročno plaćanje: 3 x 323,33€ | 6 x 161,67€ | 12 x 80,83€ Dodaj u košaricu Usporedi Favorit Raspoloživost: Raspoloživo odmah! Prikaži raspoloživost po poslovnicama Brend: Apple Kataloški broj: myed3sx/a Šifra art.: 125860 Informacijski list: (Informacijski list) Jamstvo: 24 mjeseca fizičke, 12 mjeseci pravne Vaša prava iz zakonskog jamstva Pogodnosti: Promo kod jednokratno3 −3% Preuzimanje u poslovnici Best Price Dostava: 5.00€( bez obzira na količinu ) (0) Napiši recenziju Zadnji put osvježeno: 26-11-2026 21:26:39 OPIS OPIS PROIZVODA Kontrola kamere pruža vam jednostavan način brzog pristupa alatima kamere, poput zuma ili dubinske oštrine, kako biste brzo snimili savršenu fotografiju. Poboljšana ultra širokokutna kamera s automatskim fokusom omogućuje vam snimanje nevjerojatno detaljnih makro fotografija i videa. Koristite 48MP Fusion kameru za zapanjujuće visoko rezolutne slike i zoomirajte s 2x optičkom telefoto kamerom. Iznimno pametan čip A18 je dvije generacije ispred čipa A16 Bionic u iPhoneu 15. Omogućuje napredne funkcije za fotografiju i video te podržava igranje igara na razini konzole, s iznimnom energetskom učinkovitošću. Donosi veliko povećanje trajanja baterije s do 22 sata reprodukcije videozapisa. Punite ga putem USB-C ili pričvrstite MagSafe punjač za brže bežično punjenje. iPhone 16 ima čvrst dizajn od aluminija aeronautičke kvalitete. Izuzetno je izdržljiv s najnovijom generacijom Ceramic Shield materijala koji je 2x čvršći od bilo kojeg stakla na pametnom telefonu. S iOS 18 možete obojiti ikone početnog zaslona bilo kojom bojom. Brže pronađite svoje omiljene fotografije u redizajniranoj aplikaciji Fotografije. Dodajte razigrane, animirane efekte bilo kojoj riječi, frazi ili emojiju u iMessage. Zahvaljujući otkrivanju sudara, iPhone može prepoznati tešku prometnu nesreću i pozvati pomoć ako to sami ne možete učiniti. ZAŠTO OVAJ MODEL ZAŠTO ODABRATI OVAJ PROIZVOD? Ekran 6,1\" Rezolucija 2556 x 1179 Dual SIM support Da CPU tip Hexa-Core RAM 8 GB Operativni sustav iOS Verzija Operativnog sustava iOS 18 TEHNOLOGIJE KLJUČNE TEHNOLOGIJE I PREDNOSTI Bluetooth Da USB USB Type-C NFC Da Ekran 6,1\" Rezolucija 2556 x 1179 Dual SIM support Da CPU tip Hexa-Core RAM 8 GB DETALJNE TEHNIČKE SPECIFIKACIJE Ekran 6,1\" Rezolucija 2556 x 1179 Dual SIM support Da CPU tip Hexa-Core RAM 8 GB Operativni sustav iOS Verzija Operativnog sustava iOS 18 Grafika Apple GPU Interna memorija 128 GB Kamera 48 MP + 12 MP Prednja kamera 12 MP Mobilni internet (WWAN) 5G GPS Da WLAN Da Bluetooth Da USB USB Type-C Ulaz za memorijske kartice Ne NFC Da Boja Zelena Dimenzije (ŠxVxD) 147,6 x 71,6 x 7,8 mm Težina 170 g CPU model CPU brzina Razlučivost kamere Link na stranicu proizvođača link USPOREDBA USPOREDITE SLIČNE PROIZVODE Značajka Mobitel Smartphone Apple iPhone 16 128GB… Ovaj model Punjač Apple Europlug na USB C Dodaj u košaricu Bežični punjač za mobitel Apple MagSafe… Dodaj u košaricu Kabel Apple USB C Dodaj u košaricu Bežične True wireless Bluetooth slušalic… Dodaj u košaricu Cijena 969,99 € 59,99 € 55,99 € 29,99 € 164,99 € Boja Zelena — — Bijela Bijela PITANJA ČESTO POSTAVLJANA PITANJA Mogu li preuzeti proizvod u poslovnici? Da. Preuzimanje u poslovnici je besplatno. Odaberite poslovnicu pri naručivanju; termin ovisi o raspoloživosti na toj lokaciji. Poslovnice Kolika je cijena dostave? Je li Mobitel Smartphone Apple iPhone 16 128GB - Teal (MYED3SX/A) raspoloživ? Koja je šifra artikla? Kolika je trenutna cijena? Kako mogu vratiti proizvod? RECENZIJE Kako biste ostavili recenziju, molimo prijavite se Povezani proizvodi Raspoloživo odmah! Kabel Apple USB C (M) na USB C (M) 1m bijeli (MW493ZM/A) 29,99€ Bazna cijena: 29,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Apple AirPods 5 (MKFW4ZM/A) 164,99€ Bazna cijena: 164,99€ na dan 09.11.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! In ear slušalice s mikrofonom APPLE EarPods USB C konektor bijele (MYQY3ZM/A) 24,99€ Bazna cijena: 24,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kabel Apple USB C (M) na USB C (M) 2m bijeli (MYQT3ZM/A) 41,99€ Bazna cijena: 41,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Zaštitno staklo za mobitel +class HD Plus za Apple iPhone 16 - crno 7,99€ Bazna cijena: 7,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Punjač Apple Europlug na USB C (Ž) 30W (MW2G3ZM/A) 59,99€ Bazna cijena: 59,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežični punjač za mobitel Apple MagSafe Charger (1m) (MGD74ZM/A) 55,99€ Bazna cijena: 55,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kabel Apple USB C (M) na USB C (M) 1m bijeli (MW493ZM/A) 29,99€ Bazna cijena: 29,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Apple AirPods 5 (MKFW4ZM/A) 164,99€ Bazna cijena: 164,99€ na dan 09.11.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! In ear slušalice s mikrofonom APPLE EarPods USB C konektor bijele (MYQY3ZM/A) 24,99€ Bazna cijena: 24,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kabel Apple USB C (M) na USB C (M) 2m bijeli (MYQT3ZM/A) 41,99€ Bazna cijena: 41,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Zaštitno staklo za mobitel +class HD Plus za Apple iPhone 16 - crno 7,99€ Bazna cijena: 7,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Punjač Apple Europlug na USB C (Ž) 30W (MW2G3ZM/A) 59,99€ Bazna cijena: 59,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežični punjač za mobitel Apple MagSafe Charger (1m) (MGD74ZM/A) 55,99€ Bazna cijena: 55,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kabel Apple USB C (M) na USB C (M) 1m bijeli (MW493ZM/A) 29,99€ Bazna cijena: 29,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Apple AirPods 5 (MKFW4ZM/A) 164,99€ Bazna cijena: 164,99€ na dan 09.11.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! In ear slušalice s mikrofonom APPLE EarPods USB C konektor bijele (MYQY3ZM/A) 24,99€ Bazna cijena: 24,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Previous Next NEWSLETTER Saznaj novosti i pogodnosti iz Svijeta medija! SVIJET MEDIJA D.O.O Podaci o tvrtki O nama Poslovanje Partnerstva Misija i vizija SmPRO Zaposli se u Svijetu medija UVJETI PRODAJE Privatnost i zaštita Uvjeti i pravila poslovanja Servis Newsletter Nagradni natječaji KAKO KUPOVATI Cijenik Načini dostave Načini plaćanja Raskid Ugovora POSLOVNICE I KONTAKT Poslovnice PRATITE NAS NAČINI PLAĆANJA mogućnost plaćanja do 24 rata saznaj više Sve navedene cijene su sa uračunatim PDV-om. Svijet Medija pokušava biti što precizniji u opisu proizvoda, ali ipak ne može garantirati da su opis, slika i tehnički podaci proizvoda u potpunosti točni. Copyright© 1994-2026 Svijet Medija d.o.o"
+}

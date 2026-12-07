@@ -1,0 +1,177 @@
+{
+  "shop": "svijetmedija",
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-s26-fe-s741b-8gb-256gb-dual-sim-crni/216148",
+  "fetchedAt": "2026-12-07T21:28:25.492Z",
+  "contentHash": "51c71ee01f860ebe6d6c15710f04df098cbe2ad9a26c244913d05da1e56c1923",
+  "jsonLd": {
+    "@type": "Product",
+    "@id": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-s26-fe-s741b-8gb-256gb-dual-sim-crni/216148#product",
+    "name": "Mobitel Smartphone Samsung Galaxy S26 FE S741B 8GB 256GB dual SIM - crni",
+    "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-s26-fe-s741b-8gb-256gb-dual-sim-crni/216148",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-s26-fe-s741b-8gb-256gb-dual-sim-crni/216148",
+      "priceCurrency": "EUR",
+      "price": "759.99",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition",
+      "seller": {
+        "@id": "https://www.svijet-medija.hr/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "HR"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": "5.00",
+          "currency": "EUR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "HR"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 1,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 3,
+            "unitCode": "DAY"
+          }
+        }
+      },
+      "availableDeliveryMethod": [
+        "https://schema.org/ParcelService",
+        "https://schema.org/OnSitePickup"
+      ]
+    },
+    "description": "Samsung Galaxy S26 FE donosi 6,7-inčni Dynamic AMOLED 2X zaslon FHD+ rezolucije i frekvencije osvježavanja do 120 Hz. Pokreće ga desetjezgreni Samsung Exynos 2500 procesor, uz 8 GB RAM-a, dok je za pohranu dostupno 256 GB. Za fotografiranje koristi trostruku stražnju kameru od 50 MP + 12 MP + 8 MP te prednju kameru od 12 MP. Baterija kapaciteta 4900 mAh podržava žično punjenje snagom do 45 W i bežično punjenje do 15 W. Kućište je zaštićeno prema standardu IP68, a uređaj koristi Android 17.",
+    "image": [
+      "https://images.svijet-medija.hr/img/216148-154/Samsung-Galaxy-S26-FE-S741B_1.jpg",
+      "https://images.svijet-medija.hr/img/216148-154/Samsung-Galaxy-S26-FE-S741B_2.jpg",
+      "https://images.svijet-medija.hr/img/216148-154/Samsung-Galaxy-S26-FE-S741B_3.jpg",
+      "https://images.svijet-medija.hr/img/216148-154/Samsung-Galaxy-S26-FE-S741B_4.jpg",
+      "https://images.svijet-medija.hr/img/216148-154/Samsung-Galaxy-S26-FE-S741B_5.jpg",
+      "https://images.svijet-medija.hr/img/216148-154/Samsung-Galaxy-S26-FE-S741B_6.jpg",
+      "https://images.svijet-medija.hr/img/216148-154/Samsung-Galaxy-S26-FE-S741B_7.jpg"
+    ],
+    "sku": "216148-154",
+    "gtin13": "8806099395360",
+    "brand": {
+      "@type": "Brand",
+      "name": "Samsung"
+    },
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "Ekran",
+        "value": "6,7\""
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Rezolucija",
+        "value": "1080x2340"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Dual SIM support",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU tip",
+        "value": "Deca-Core"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU model",
+        "value": "1 x Cortex-X925 + 2 x Cortex-A725 + 5 x Cortex-A725 + 2 x Cortex-A520"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU brzina",
+        "value": "1 x 3.3GHz + 2 x 2.74GHz + 5 x 2.36GHz + 2 x 1.8GHz"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Operativni sustav",
+        "value": "Android"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Verzija Operativnog sustava",
+        "value": "Android 17"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Grafika",
+        "value": "Xclipse 950"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interna memorija",
+        "value": "256 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Kamera",
+        "value": "50 MP + 8 MP + 12 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Prednja kamera",
+        "value": "12 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Mobilni internet (WWAN)",
+        "value": "5G"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "GPS",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "WLAN",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Bluetooth",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "USB",
+        "value": "USB Type-C"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "NFC",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Boja",
+        "value": "Crna"
+      }
+    ]
+  },
+  "text": "Privola Pojedinosti O kolačićima Ova web-stranica koristi kolačiće Kolačiće upotrebljavamo kako bismo personalizirali sadržaj i oglase, omogućili značajke društvenih medija i analizirali promet. Isto tako, podatke o vašoj upotrebi naše web-lokacije dijelimo s partnerima za društvene medije, oglašavanje i analizu, a oni ih mogu kombinirati s drugim podacima koje ste im pružili ili koje su prikupili dok ste upotrebljavali njihove usluge. Odabir pristanka Nužni Za postavke Statistički Marketinški Uskrati Dopusti selektiranje Dopusti sve Skoči na glavni sadržaj Top menu Načini plaćanja Poslovnice Dostava Servis SmPRO O nama webshop 01 6399 222 Usporedi Favorit Prijava 0 Informatika i ured Kućna elektronika Kućanski aparati Satovi, Auto i mobilnost Gaming, igračke i dronovi BRAND SHOPOVI Akcije i novosti Početna Mobiteli Mobitel Smartphone Samsung Galaxy S26 FE S741B 8GB 256GB dual SIM - crni Previous Next Mobitel Smartphone Samsung Galaxy S26 FE S741B 8GB 256GB dual SIM - crni 6,7\" 1080x2340 Deca-Core 8 GB Android Android 17 Uz promo kod jednokratno3 ostvarite 3% popusta za jednokratna plaćanja. AKCIJA -15,55% 759,99 € Ušteda: 140,00 € Redovna cijena: 899,99 € Najniža cijena tijekom razdoblja od 30 dana prije provođenja posebnog oblika prodaje. (Vrijedi od 01-11-26 do 30-12-2026) Bazna cijena: 899,99€ na dan 10.09.2026 Za dodatni popust u košarici unesite jedan promo kod: JEDNOKRATNO3 -3% Ušteda 22,80 € Kopiraj kod Obročno plaćanje: 3 x 253,33€ | 6 x 126,67€ | 12 x 63,33€ Dodaj u košaricu Usporedi Favorit Raspoloživost: Raspoloživo odmah! Prikaži raspoloživost po poslovnicama Brend: Samsung Kataloški broj: SM-S741BZKGEUE Šifra art.: 216148 Informacijski list: (Informacijski list) Jamstvo: 24 mjeseca Vaša prava iz zakonskog jamstva Pogodnosti: Promo kod jednokratno3 −3% Preuzimanje u poslovnici Akcija Dostava: 5.00€( bez obzira na količinu ) (0) Napiši recenziju Zadnji put osvježeno: 07-12-2026 12:44:02 OPIS OPIS PROIZVODA Samsung Galaxy S26 FE donosi 6,7-inčni Dynamic AMOLED 2X zaslon FHD+ rezolucije i frekvencije osvježavanja do 120 Hz. Pokreće ga desetjezgreni Samsung Exynos 2500 procesor, uz 8 GB RAM-a, dok je za pohranu dostupno 256 GB. Za fotografiranje koristi trostruku stražnju kameru od 50 MP + 12 MP + 8 MP te prednju kameru od 12 MP. Baterija kapaciteta 4900 mAh podržava žično punjenje snagom do 45 W i bežično punjenje do 15 W. Kućište je zaštićeno prema standardu IP68, a uređaj koristi Android 17. ZAŠTO OVAJ MODEL ZAŠTO ODABRATI OVAJ PROIZVOD? Ekran 6,7\" Rezolucija 1080x2340 Dual SIM support Da CPU tip Deca-Core CPU model 1 x Cortex-X925 + 2 x Cortex-A725 + 5 x Cortex-A725 + 2 x Cortex-A520 CPU brzina 1 x 3.3GHz + 2 x 2.74GHz + 5 x 2.36GHz + 2 x 1.8GHz RAM 8 GB TEHNOLOGIJE KLJUČNE TEHNOLOGIJE I PREDNOSTI Bluetooth Da USB USB Type-C NFC Da Ekran 6,7\" Rezolucija 1080x2340 Dual SIM support Da CPU tip Deca-Core CPU model 1 x Cortex-X925 + 2 x Cortex-A725 + 5 x Cortex-A725 + 2 x Cortex-A520 DETALJNE TEHNIČKE SPECIFIKACIJE Ekran 6,7\" Rezolucija 1080x2340 Dual SIM support Da CPU tip Deca-Core CPU model 1 x Cortex-X925 + 2 x Cortex-A725 + 5 x Cortex-A725 + 2 x Cortex-A520 CPU brzina 1 x 3.3GHz + 2 x 2.74GHz + 5 x 2.36GHz + 2 x 1.8GHz RAM 8 GB Operativni sustav Android Verzija Operativnog sustava Android 17 Grafika Xclipse 950 Interna memorija 256 GB Kamera 50 MP + 8 MP + 12 MP Prednja kamera 12 MP Mobilni internet (WWAN) 5G GPS Da WLAN Da Bluetooth Da USB USB Type-C Ulaz za memorijske kartice Ne NFC Da Boja Crna Dimenzije (ŠxVxD) 76,9 x 161,6 x 7,4 mm Težina 193 g Razlučivost kamere USPOREDBA USPOREDITE SLIČNE PROIZVODE Značajka Mobitel Smartphone Samsung Galaxy S26 FE… Ovaj model Kućni punjač za mobitel SAMSUNG Europlug… Dodaj u košaricu Kabel SAMSUNG USB C Dodaj u košaricu Bežične True wireless Bluetooth slušalic… Dodaj u košaricu Bežični punjač za mobitel SAMSUNG Wirele… Nije raspoloživo Cijena 759,99 € 39,99 € 19,99 € 159,99 € 61,99 € Boja Crna — Crna Crna — PITANJA ČESTO POSTAVLJANA PITANJA Mogu li preuzeti proizvod u poslovnici? Da. Preuzimanje u poslovnici je besplatno. Odaberite poslovnicu pri naručivanju; termin ovisi o raspoloživosti na toj lokaciji. Poslovnice Kolika je cijena dostave? Je li Mobitel Smartphone Samsung Galaxy S26 FE S741B 8GB 256GB dual SIM - crni raspoloživ? Koja je šifra artikla? Kolika je trenutna cijena? Kako mogu vratiti proizvod? RECENZIJE Kako biste ostavili recenziju, molimo prijavite se Povezani proizvodi Raspoloživo odmah! Kabel SAMSUNG USB C (M) na USB C (M) EP-DN975BBEGWW 5A 100W - crni 19,99€ Bazna cijena: 19,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Samsung Galaxy Buds 4 Pro R640 - crne 249,99€ 36,00 % 159,99€ Bazna cijena: 249,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Trenutno nije raspoloživo. Bežični punjač za mobitel SAMSUNG Wireless charger s adapterom 15W EP-P2400TBEGEU - crni 61,99€ Bazna cijena: 61,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Trenutno nije raspoloživo. Privjesak Samsung Galaxy Smart Tag 2 T5600BBEGEU - crni 39,99€ Bazna cijena: 39,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Pametni sat SAMSUNG Galaxy Watch9 L340 40mm BT - grafitni 409,99€ 21,95 % 319,99€ Bazna cijena: 409,99€ na dan 10.09.2026 Dodatnih 3% uz promo kod Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kućni punjač za mobitel SAMSUNG Europlug na USB C (Ž) 45W EP-T4511NBEGEU - crni 39,99€ Bazna cijena: 39,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kabel SAMSUNG USB C (M) na USB C (M) EP-DN975BBEGWW 5A 100W - crni 19,99€ Bazna cijena: 19,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Samsung Galaxy Buds 4 Pro R640 - crne 249,99€ 36,00 % 159,99€ Bazna cijena: 249,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Trenutno nije raspoloživo. Bežični punjač za mobitel SAMSUNG Wireless charger s adapterom 15W EP-P2400TBEGEU - crni 61,99€ Bazna cijena: 61,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Trenutno nije raspoloživo. Privjesak Samsung Galaxy Smart Tag 2 T5600BBEGEU - crni 39,99€ Bazna cijena: 39,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Pametni sat SAMSUNG Galaxy Watch9 L340 40mm BT - grafitni 409,99€ 21,95 % 319,99€ Bazna cijena: 409,99€ na dan 10.09.2026 Dodatnih 3% uz promo kod Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kućni punjač za mobitel SAMSUNG Europlug na USB C (Ž) 45W EP-T4511NBEGEU - crni 39,99€ Bazna cijena: 39,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kabel SAMSUNG USB C (M) na USB C (M) EP-DN975BBEGWW 5A 100W - crni 19,99€ Bazna cijena: 19,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Samsung Galaxy Buds 4 Pro R640 - crne 249,99€ 36,00 % 159,99€ Bazna cijena: 249,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Trenutno nije raspoloživo. Bežični punjač za mobitel SAMSUNG Wireless charger s adapterom 15W EP-P2400TBEGEU - crni 61,99€ Bazna cijena: 61,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Trenutno nije raspoloživo. Privjesak Samsung Galaxy Smart Tag 2 T5600BBEGEU - crni 39,99€ Bazna cijena: 39,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Previous Next NEWSLETTER Saznaj novosti i pogodnosti iz Svijeta medija! SVIJET MEDIJA D.O.O Podaci o tvrtki O nama Poslovanje Partnerstva Misija i vizija SmPRO Zaposli se u Svijetu medija UVJETI PRODAJE Privatnost i zaštita Uvjeti i pravila poslovanja Servis Newsletter Nagradni natječaji KAKO KUPOVATI Cijenik Načini dostave Načini plaćanja Raskid Ugovora POSLOVNICE I KONTAKT Poslovnice PRATITE NAS NAČINI PLAĆANJA mogućnost plaćanja do 24 rata saznaj više Sve navedene cijene su sa uračunatim PDV-om. Svijet Medija pokušava biti što precizniji u opisu proizvoda, ali ipak ne može garantirati da su opis, slika i tehnički podaci proizvoda u potpunosti točni. Copyright© 1994-2026 Svijet Medija d.o.o"
+}

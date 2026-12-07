@@ -10,3 +10,16 @@ export const Listing = z
     color: z.string().min(1).nullable(),
   })
   .strict();
+
+// One product page as saved by the snapshot script. Raw and untrusted.
+export const PageSnapshot = z
+  .object({
+    shop: z.enum(["svijetmedija", "instar"]),
+    url: z.url(),
+    fetchedAt: z.iso.datetime(),
+    contentHash: z.string().regex(/^[a-f0-9]{64}$/),
+    jsonLd: z.record(z.string(), z.unknown()),
+    text: z.string().min(200),
+  })
+  .strict();
+export type PageSnapshot = z.infer<typeof PageSnapshot>;

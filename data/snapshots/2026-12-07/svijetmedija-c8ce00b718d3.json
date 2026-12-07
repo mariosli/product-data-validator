@@ -1,0 +1,174 @@
+{
+  "shop": "svijetmedija",
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-15-128gb-midnight-mtp03sxa/118895",
+  "fetchedAt": "2026-12-07T21:29:49.357Z",
+  "contentHash": "bdbdc3075a7aa8bcf2397a3cef1e284ac59a6f6238ec7ebffcfdb412c76a0bc8",
+  "jsonLd": {
+    "@type": "Product",
+    "@id": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-15-128gb-midnight-mtp03sxa/118895#product",
+    "name": "Mobitel Smartphone Apple iPhone 15 128GB - Midnight (MTP03SX/A)",
+    "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-15-128gb-midnight-mtp03sxa/118895",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-15-128gb-midnight-mtp03sxa/118895",
+      "priceCurrency": "EUR",
+      "price": "869.99",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition",
+      "seller": {
+        "@id": "https://www.svijet-medija.hr/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "HR"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": "5.00",
+          "currency": "EUR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "HR"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 1,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 3,
+            "unitCode": "DAY"
+          }
+        }
+      },
+      "availableDeliveryMethod": [
+        "https://schema.org/ParcelService",
+        "https://schema.org/OnSitePickup"
+      ]
+    },
+    "description": "Inovativni novi dizajn ima stražnje staklo koje je prožeto bojom kroz cijeli materijal. Prilagođeni postupak dvostruke ionske izmjene za staklo i aluminijsko kućište za zrakoplovstvo čine iPhone 15 nevjerojatno izdržljivim. Dynamic Island prikazuje upozorenja i aktivnosti uživo — tako da ih ne propustite dok radite nešto drugo. Možete pratiti svoju sljedeću vožnju, vidjeti tko zove, provjeriti status leta i još mnogo toga. Potpuno nova glavna kamera od 48 MP koja snima u super-visokoj razlučivosti, stoga je lakše nego ikad snimiti izvanredne fotografije s nevjerojatnim detaljima — od brzih fotografija do zapanjujućih krajolika. Više detalja i bogatija boja čine dramatičnu razliku u vašim portretima. Sada možete dodirnuti za prebacivanje fokusa između subjekata — čak i nakon što snimite fotografiju. Nova pomoć na cesti putem satelita može vam pružiti pomoć za stvari kao što su probušena guma ili prazan akumulator, čak i kada ste izvan mreže. iPhone također ima SOS u hitnim slučajevima putem satelita i detekciju sudara, dvije vitalne sigurnosne značajke koje su pomogle u spašavanju života. Novi USB-C priključak.",
+    "image": [
+      "https://images.svijet-medija.hr/img/118895-154/trejhrtuj.jpg",
+      "https://images.svijet-medija.hr/img/118895-154/hterjh.jpg",
+      "https://images.svijet-medija.hr/img/118895-154/rtjutlo.jpg",
+      "https://images.svijet-medija.hr/img/118895-154/ejtzuu.jpg"
+    ],
+    "sku": "118895-154",
+    "gtin12": "195949036033",
+    "brand": {
+      "@type": "Brand",
+      "name": "Apple"
+    },
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "Ekran",
+        "value": "6,1\""
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Rezolucija",
+        "value": "1179 x 2556"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU tip",
+        "value": "Hexa-Core"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU model",
+        "value": "2 x Everest + 4 x Sawtooth"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU brzina",
+        "value": "2 x 3.46 GHz + 4 x 2.02 GHz"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "RAM",
+        "value": "6 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Operativni sustav",
+        "value": "iOS"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Verzija Operativnog sustava",
+        "value": "IOS 17"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Grafika",
+        "value": "Apple GPU"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interna memorija",
+        "value": "128 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Kamera",
+        "value": "48 MP + 12 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Prednja kamera",
+        "value": "12 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Mobilni internet (WWAN)",
+        "value": "5G"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "GPS",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "WLAN",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Bluetooth",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "USB",
+        "value": "USB Type-C"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "NFC",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Boja",
+        "value": "Crna"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Dimenzije (ŠxVxD)",
+        "value": "147,6 x 71,6 x 7,8 mm"
+      }
+    ]
+  },
+  "text": "Privola Pojedinosti O kolačićima Ova web-stranica koristi kolačiće Kolačiće upotrebljavamo kako bismo personalizirali sadržaj i oglase, omogućili značajke društvenih medija i analizirali promet. Isto tako, podatke o vašoj upotrebi naše web-lokacije dijelimo s partnerima za društvene medije, oglašavanje i analizu, a oni ih mogu kombinirati s drugim podacima koje ste im pružili ili koje su prikupili dok ste upotrebljavali njihove usluge. Odabir pristanka Nužni Za postavke Statistički Marketinški Uskrati Dopusti selektiranje Dopusti sve Skoči na glavni sadržaj Top menu Načini plaćanja Poslovnice Dostava Servis SmPRO O nama webshop 01 6399 222 Usporedi Favorit Prijava 0 Informatika i ured Kućna elektronika Kućanski aparati Satovi, Auto i mobilnost Gaming, igračke i dronovi BRAND SHOPOVI Akcije i novosti Početna Mobiteli Mobitel Smartphone Apple iPhone 15 128GB - Midnight (MTP03SX/A) Mobitel Smartphone Apple iPhone 15 128GB - Midnight (MTP03SX/A) 6,1\" 1179 x 2556 Hexa-Core 2 x Everest + 4 x Sawtooth 2 x 3.46 GHz + 4 x 2.02 GHz 6 GB Uz promo kod jednokratno3 ostvarite 3% popusta za jednokratna plaćanja. Cijena: 869,99 € Bazna cijena: 789,99€ na dan 10.09.2026 Za dodatni popust u košarici unesite jedan promo kod: JEDNOKRATNO3 -3% Ušteda 26,10 € Kopiraj kod Obročno plaćanje: 3 x 290,00€ | 6 x 145,00€ | 12 x 72,50€ Dodaj u košaricu Usporedi Favorit Raspoloživost: Raspoloživo odmah! Prikaži raspoloživost po poslovnicama Brend: Apple Kataloški broj: mtp03sx/a Šifra art.: 118895 Informacijski list: (Informacijski list) Jamstvo: 24 mjeseca fizičke, 12 mjeseci pravne Vaša prava iz zakonskog jamstva Pogodnosti: Promo kod jednokratno3 −3% Preuzimanje u poslovnici Dostava: 5.00€( bez obzira na količinu ) (0) Napiši recenziju Zadnji put osvježeno: 05-12-2026 15:44:02 OPIS OPIS PROIZVODA Inovativni novi dizajn ima stražnje staklo koje je prožeto bojom kroz cijeli materijal. Prilagođeni postupak dvostruke ionske izmjene za staklo i aluminijsko kućište za zrakoplovstvo čine iPhone 15 nevjerojatno izdržljivim. Dynamic Island prikazuje upozorenja i aktivnosti uživo — tako da ih ne propustite dok radite nešto drugo. Možete pratiti svoju sljedeću vožnju, vidjeti tko zove, provjeriti status leta i još mnogo toga. Potpuno nova glavna kamera od 48 MP koja snima u super-visokoj razlučivosti, stoga je lakše nego ikad snimiti izvanredne fotografije s nevjerojatnim detaljima — od brzih fotografija do zapanjujućih krajolika. Više detalja i bogatija boja čine dramatičnu razliku u vašim portretima. Sada možete dodirnuti za prebacivanje fokusa između subjekata — čak i nakon što snimite fotografiju. Nova pomoć na cesti putem satelita može vam pružiti pomoć za stvari kao što su probušena guma ili prazan akumulator, čak i kada ste izvan mreže. iPhone također ima SOS u hitnim slučajevima putem satelita i detekciju sudara, dvije vitalne sigurnosne značajke koje su pomogle u spašavanju života. Novi USB-C priključak. ZAŠTO OVAJ MODEL ZAŠTO ODABRATI OVAJ PROIZVOD? Ekran 6,1\" Rezolucija 1179 x 2556 CPU tip Hexa-Core CPU model 2 x Everest + 4 x Sawtooth CPU brzina 2 x 3.46 GHz + 4 x 2.02 GHz RAM 6 GB Operativni sustav iOS TEHNOLOGIJE KLJUČNE TEHNOLOGIJE I PREDNOSTI Bluetooth Da USB USB Type-C NFC Da Ekran 6,1\" Rezolucija 1179 x 2556 CPU tip Hexa-Core CPU model 2 x Everest + 4 x Sawtooth CPU brzina 2 x 3.46 GHz + 4 x 2.02 GHz DETALJNE TEHNIČKE SPECIFIKACIJE Ekran 6,1\" Rezolucija 1179 x 2556 CPU tip Hexa-Core CPU model 2 x Everest + 4 x Sawtooth CPU brzina 2 x 3.46 GHz + 4 x 2.02 GHz RAM 6 GB Operativni sustav iOS Verzija Operativnog sustava IOS 17 Grafika Apple GPU Interna memorija 128 GB Kamera 48 MP + 12 MP Prednja kamera 12 MP Mobilni internet (WWAN) 5G GPS Da WLAN Da Bluetooth Da USB USB Type-C Ulaz za memorijske kartice Ne NFC Da Boja Crna Dimenzije (ŠxVxD) 147,6 x 71,6 x 7,8 mm Težina 171 g Dual SIM support Razlučivost kamere Link na stranicu proizvođača link USPOREDBA USPOREDITE SLIČNE PROIZVODE Značajka Mobitel Smartphone Apple iPhone 15 128GB… Ovaj model Punjač Apple Europlug na USB C Dodaj u košaricu Bežični punjač za mobitel Apple MagSafe… Dodaj u košaricu Kabel Apple USB C Dodaj u košaricu Bežične True wireless Bluetooth slušalic… Dodaj u košaricu Cijena 869,99 € 33,99 € 55,99 € 29,99 € 164,99 € Boja Crna — — Bijela Bijela PITANJA ČESTO POSTAVLJANA PITANJA Mogu li preuzeti proizvod u poslovnici? Da. Preuzimanje u poslovnici je besplatno. Odaberite poslovnicu pri naručivanju; termin ovisi o raspoloživosti na toj lokaciji. Poslovnice Kolika je cijena dostave? Je li Mobitel Smartphone Apple iPhone 15 128GB - Midnight (MTP03SX/A) raspoloživ? Koja je šifra artikla? Kolika je trenutna cijena? Kako mogu vratiti proizvod? RECENZIJE Kako biste ostavili recenziju, molimo prijavite se Povezani proizvodi Raspoloživo odmah! Kabel Apple USB C (M) na USB C (M) 1m bijeli (MW493ZM/A) 29,99€ Bazna cijena: 29,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Apple AirPods 5 (MKFW4ZM/A) 164,99€ Bazna cijena: 164,99€ na dan 09.11.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! In ear slušalice s mikrofonom APPLE EarPods USB C konektor bijele (MYQY3ZM/A) 24,99€ Bazna cijena: 24,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kabel Apple USB C (M) na USB C (M) 2m bijeli (MYQT3ZM/A) 41,99€ Bazna cijena: 41,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Zaštitno staklo za mobitel +class HD Plus za Apple iPhone 15 - crno 7,99€ Bazna cijena: 7,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Punjač Apple Europlug na USB C (Ž) 20W bijeli (MD3J4ZM/A) 33,99€ Bazna cijena: 33,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežični punjač za mobitel Apple MagSafe Charger (1m) (MGD74ZM/A) 55,99€ Bazna cijena: 55,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kabel Apple USB C (M) na USB C (M) 1m bijeli (MW493ZM/A) 29,99€ Bazna cijena: 29,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Apple AirPods 5 (MKFW4ZM/A) 164,99€ Bazna cijena: 164,99€ na dan 09.11.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! In ear slušalice s mikrofonom APPLE EarPods USB C konektor bijele (MYQY3ZM/A) 24,99€ Bazna cijena: 24,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kabel Apple USB C (M) na USB C (M) 2m bijeli (MYQT3ZM/A) 41,99€ Bazna cijena: 41,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Zaštitno staklo za mobitel +class HD Plus za Apple iPhone 15 - crno 7,99€ Bazna cijena: 7,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Punjač Apple Europlug na USB C (Ž) 20W bijeli (MD3J4ZM/A) 33,99€ Bazna cijena: 33,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežični punjač za mobitel Apple MagSafe Charger (1m) (MGD74ZM/A) 55,99€ Bazna cijena: 55,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kabel Apple USB C (M) na USB C (M) 1m bijeli (MW493ZM/A) 29,99€ Bazna cijena: 29,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Apple AirPods 5 (MKFW4ZM/A) 164,99€ Bazna cijena: 164,99€ na dan 09.11.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! In ear slušalice s mikrofonom APPLE EarPods USB C konektor bijele (MYQY3ZM/A) 24,99€ Bazna cijena: 24,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Previous Next NEWSLETTER Saznaj novosti i pogodnosti iz Svijeta medija! SVIJET MEDIJA D.O.O Podaci o tvrtki O nama Poslovanje Partnerstva Misija i vizija SmPRO Zaposli se u Svijetu medija UVJETI PRODAJE Privatnost i zaštita Uvjeti i pravila poslovanja Servis Newsletter Nagradni natječaji KAKO KUPOVATI Cijenik Načini dostave Načini plaćanja Raskid Ugovora POSLOVNICE I KONTAKT Poslovnice PRATITE NAS NAČINI PLAĆANJA mogućnost plaćanja do 24 rata saznaj više Sve navedene cijene su sa uračunatim PDV-om. Svijet Medija pokušava biti što precizniji u opisu proizvoda, ali ipak ne može garantirati da su opis, slika i tehnički podaci proizvoda u potpunosti točni. Copyright© 1994-2026 Svijet Medija d.o.o"
+}

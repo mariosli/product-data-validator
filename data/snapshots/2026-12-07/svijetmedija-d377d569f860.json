@@ -1,0 +1,179 @@
+{
+  "shop": "svijetmedija",
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-a57-5g-a576b-8gb-128gb-dual-sim-sivi/212735",
+  "fetchedAt": "2026-12-07T21:40:48.817Z",
+  "contentHash": "1b02935ea32a872359f4e8aa33223151e6b6ddd5c067260eb6cd216cbfeb62dd",
+  "jsonLd": {
+    "@type": "Product",
+    "@id": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-a57-5g-a576b-8gb-128gb-dual-sim-sivi/212735#product",
+    "name": "Mobitel Smartphone Samsung Galaxy A57 5G A576B 8GB 128GB dual SIM - sivi",
+    "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-a57-5g-a576b-8gb-128gb-dual-sim-sivi/212735",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-a57-5g-a576b-8gb-128gb-dual-sim-sivi/212735",
+      "priceCurrency": "EUR",
+      "price": "389.99",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition",
+      "seller": {
+        "@id": "https://www.svijet-medija.hr/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "HR"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": "5.00",
+          "currency": "EUR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "HR"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 1,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 3,
+            "unitCode": "DAY"
+          }
+        }
+      },
+      "availableDeliveryMethod": [
+        "https://schema.org/ParcelService",
+        "https://schema.org/OnSitePickup"
+      ]
+    },
+    "description": "Upoznajte novi Galaxy A57 5G – redizajniran sprijeda i straga te spreman ostaviti dojam gdje god krenete. Tanji nego ikad prije, Galaxy A57 5G donosi upečatljivo elegantnu siluetu s modernom sjajnom završnom obradom koja privlači poglede. Intuitivno pretražujte bilo što na zaslonu uz Circle to Search i podignite svoju produktivnost na novu razinu uz Awesome Intelligence značajke poput Object Eraser, Best Face i Edit suggestion. Zabilježite nezaboravne trenutke uz nadograđene kamere, danju i noću, čak i pri slabom osvjetljenju. Svladajte dan uz zaštitu s IP68 certifikatom i nastavite bez brige zahvaljujući dugotrajnoj bateriji koja može trajati do dva dana. Uz do 6 nadogradnji OS-a i 6 godina sigurnosnih ažuriranja, lakše je nego prije ostati u tijeku.",
+    "image": [
+      "https://images.svijet-medija.hr/img/212735-154/Samsung Galaxy A57 5G A576B 8GB 128GB dual SIM sivi_1.jpg",
+      "https://images.svijet-medija.hr/img/212735-154/Samsung Galaxy A57 5G A576B 8GB 128GB dual SIM sivi_2.jpg",
+      "https://images.svijet-medija.hr/img/212735-154/Samsung Galaxy A57 5G A576B 8GB 128GB dual SIM sivi_3.jpg",
+      "https://images.svijet-medija.hr/img/212735-154/Samsung Galaxy A57 5G A576B 8GB 128GB dual SIM sivi_4.jpg",
+      "https://images.svijet-medija.hr/img/212735-154/Samsung Galaxy A57 5G A576B 8GB 128GB dual SIM sivi_5.jpg",
+      "https://images.svijet-medija.hr/img/212735-154/Samsung Galaxy A57 5G A576B 8GB 128GB dual SIM sivi_6.jpg",
+      "https://images.svijet-medija.hr/img/212735-154/Samsung Galaxy A57 5G A576B 8GB 128GB dual SIM sivi_7.jpg",
+      "https://images.svijet-medija.hr/img/212735-154/Samsung Galaxy A57 5G A576B 8GB 128GB dual SIM sivi_8.jpg",
+      "https://images.svijet-medija.hr/img/212735-154/Samsung Galaxy A57 5G A576B 8GB 128GB dual SIM sivi_9.jpg"
+    ],
+    "sku": "212735-154",
+    "gtin13": "8806099028114",
+    "brand": {
+      "@type": "Brand",
+      "name": "Samsung"
+    },
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "Ekran",
+        "value": "6,6\""
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Rezolucija",
+        "value": "1080 x 2340"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Dual SIM support",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU tip",
+        "value": "Octa-Core"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU model",
+        "value": "1 x Cortex-720 + 4 x Cortex-720 + 3 x Cortex-520"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU brzina",
+        "value": "1 x 2.9 GHz + 4 x 2.6 GHz + 3 x 1.95 GHz"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Operativni sustav",
+        "value": "Android"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Verzija Operativnog sustava",
+        "value": "Android 16"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Grafika",
+        "value": "Xclipse 550"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interna memorija",
+        "value": "128 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Kamera",
+        "value": "50 MP + 12 MP + 5 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Prednja kamera",
+        "value": "12 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Mobilni internet (WWAN)",
+        "value": "5G"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "GPS",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "WLAN",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Bluetooth",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "USB",
+        "value": "USB Type-C"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "NFC",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Boja",
+        "value": "Siva"
+      }
+    ]
+  },
+  "text": "Privola Pojedinosti O kolačićima Ova web-stranica koristi kolačiće Kolačiće upotrebljavamo kako bismo personalizirali sadržaj i oglase, omogućili značajke društvenih medija i analizirali promet. Isto tako, podatke o vašoj upotrebi naše web-lokacije dijelimo s partnerima za društvene medije, oglašavanje i analizu, a oni ih mogu kombinirati s drugim podacima koje ste im pružili ili koje su prikupili dok ste upotrebljavali njihove usluge. Odabir pristanka Nužni Za postavke Statistički Marketinški Uskrati Dopusti selektiranje Dopusti sve Skoči na glavni sadržaj Top menu Načini plaćanja Poslovnice Dostava Servis SmPRO O nama webshop 01 6399 222 Usporedi Favorit Prijava 0 Informatika i ured Kućna elektronika Kućanski aparati Satovi, Auto i mobilnost Gaming, igračke i dronovi BRAND SHOPOVI Akcije i novosti Početna Mobiteli Mobitel Smartphone Samsung Galaxy A57 5G A576B 8GB 128GB dual SIM - sivi Previous Next Mobitel Smartphone Samsung Galaxy A57 5G A576B 8GB 128GB dual SIM - sivi 6,6\" 1080 x 2340 Octa-Core 8 GB Android Android 16 Uz promo kod jednokratno3 ostvarite 3% popusta za jednokratna plaćanja. AKCIJA -28,57% 389,99 € Ušteda: 156,00 € Redovna cijena: 545,99 € Najniža cijena tijekom razdoblja od 30 dana prije provođenja posebnog oblika prodaje. (Vrijedi od 01-11-26 do 30-12-2026) Bazna cijena: 545,99€ na dan 10.09.2026 Za dodatni popust u košarici unesite jedan promo kod: JEDNOKRATNO3 -3% Ušteda 11,70 € Kopiraj kod Obročno plaćanje: 3 x 130,00€ | 6 x 65,00€ | 12 x 32,50€ Dodaj u košaricu Usporedi Favorit Raspoloživost: Raspoloživo odmah! Prikaži raspoloživost po poslovnicama Brend: Samsung Kataloški broj: SM-A576BZABEUE Šifra art.: 212735 Informacijski list: (Informacijski list) Jamstvo: 24 mjeseca Vaša prava iz zakonskog jamstva Pogodnosti: Promo kod jednokratno3 −3% Preuzimanje u poslovnici Akcija Dostava: 5.00€( bez obzira na količinu ) (0) Napiši recenziju Zadnji put osvježeno: 02-12-2026 18:00:01 OPIS OPIS PROIZVODA Upoznajte novi Galaxy A57 5G – redizajniran sprijeda i straga te spreman ostaviti dojam gdje god krenete. Tanji nego ikad prije, Galaxy A57 5G donosi upečatljivo elegantnu siluetu s modernom sjajnom završnom obradom koja privlači poglede. Intuitivno pretražujte bilo što na zaslonu uz Circle to Search i podignite svoju produktivnost na novu razinu uz Awesome Intelligence značajke poput Object Eraser, Best Face i Edit suggestion. Zabilježite nezaboravne trenutke uz nadograđene kamere, danju i noću, čak i pri slabom osvjetljenju. Svladajte dan uz zaštitu s IP68 certifikatom i nastavite bez brige zahvaljujući dugotrajnoj bateriji koja može trajati do dva dana. Uz do 6 nadogradnji OS-a i 6 godina sigurnosnih ažuriranja, lakše je nego prije ostati u tijeku. ZAŠTO OVAJ MODEL ZAŠTO ODABRATI OVAJ PROIZVOD? Ekran 6,6\" Rezolucija 1080 x 2340 Dual SIM support Da CPU tip Octa-Core CPU model 1 x Cortex-720 + 4 x Cortex-720 + 3 x Cortex-520 CPU brzina 1 x 2.9 GHz + 4 x 2.6 GHz + 3 x 1.95 GHz RAM 8 GB TEHNOLOGIJE KLJUČNE TEHNOLOGIJE I PREDNOSTI Bluetooth Da USB USB Type-C NFC Da Ekran 6,6\" Rezolucija 1080 x 2340 Dual SIM support Da CPU tip Octa-Core CPU model 1 x Cortex-720 + 4 x Cortex-720 + 3 x Cortex-520 DETALJNE TEHNIČKE SPECIFIKACIJE Ekran 6,6\" Rezolucija 1080 x 2340 Dual SIM support Da CPU tip Octa-Core CPU model 1 x Cortex-720 + 4 x Cortex-720 + 3 x Cortex-520 CPU brzina 1 x 2.9 GHz + 4 x 2.6 GHz + 3 x 1.95 GHz RAM 8 GB Operativni sustav Android Verzija Operativnog sustava Android 16 Grafika Xclipse 550 Interna memorija 128 GB Kamera 50 MP + 12 MP + 5 MP Prednja kamera 12 MP Mobilni internet (WWAN) 5G GPS Da WLAN Da Bluetooth Da USB USB Type-C Ulaz za memorijske kartice Ne NFC Da Boja Siva Dimenzije (ŠxVxD) 76,8 x 161,5 x 6,9 mm Težina 179 g Razlučivost kamere Link na stranicu proizvođača link USPOREDBA USPOREDITE SLIČNE PROIZVODE Značajka Mobitel Smartphone Samsung Galaxy A57 5G… Ovaj model Kućni punjač za mobitel SAMSUNG Europlug… Dodaj u košaricu Kabel SAMSUNG USB C Dodaj u košaricu Bežične True wireless Bluetooth slušalic… Dodaj u košaricu Privjesak Samsung Galaxy Smart Tag 2 T56… Nije raspoloživo Cijena 389,99 € 39,99 € 19,99 € 119,99 € 39,99 € Boja Siva — Crna Crna — PITANJA ČESTO POSTAVLJANA PITANJA Mogu li preuzeti proizvod u poslovnici? Da. Preuzimanje u poslovnici je besplatno. Odaberite poslovnicu pri naručivanju; termin ovisi o raspoloživosti na toj lokaciji. Poslovnice Kolika je cijena dostave? Je li Mobitel Smartphone Samsung Galaxy A57 5G A576B 8GB 128GB dual SIM - sivi raspoloživ? Koja je šifra artikla? Kolika je trenutna cijena? Kako mogu vratiti proizvod? RECENZIJE Kako biste ostavili recenziju, molimo prijavite se Povezani proizvodi Raspoloživo odmah! Kabel SAMSUNG USB C (M) na USB C (M) EP-DN975BBEGWW 5A 100W - crni 19,99€ Bazna cijena: 19,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Samsung Galaxy Buds 4 R540 - crne 179,99€ 33,34 % 119,99€ Bazna cijena: 179,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Trenutno nije raspoloživo. Privjesak Samsung Galaxy Smart Tag 2 T5600BBEGEU - crni 39,99€ Bazna cijena: 39,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! In ear slušalice s mikrofonom SAMSUNG EO-IC100BB stereo USB C - crne 27,99€ Bazna cijena: 27,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kućni punjač za mobitel SAMSUNG Europlug na 1x USB A (Ž) 2x USB C (Ž) 65W EP-T6530NBEGEU - crni 49,99€ Bazna cijena: 49,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kućni punjač za mobitel SAMSUNG Europlug na USB C (Ž) 45W EP-T4511NBEGEU - crni 39,99€ Bazna cijena: 39,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kabel SAMSUNG USB C (M) na USB C (M) EP-DN975BBEGWW 5A 100W - crni 19,99€ Bazna cijena: 19,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Samsung Galaxy Buds 4 R540 - crne 179,99€ 33,34 % 119,99€ Bazna cijena: 179,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Trenutno nije raspoloživo. Privjesak Samsung Galaxy Smart Tag 2 T5600BBEGEU - crni 39,99€ Bazna cijena: 39,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! In ear slušalice s mikrofonom SAMSUNG EO-IC100BB stereo USB C - crne 27,99€ Bazna cijena: 27,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kućni punjač za mobitel SAMSUNG Europlug na 1x USB A (Ž) 2x USB C (Ž) 65W EP-T6530NBEGEU - crni 49,99€ Bazna cijena: 49,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kućni punjač za mobitel SAMSUNG Europlug na USB C (Ž) 45W EP-T4511NBEGEU - crni 39,99€ Bazna cijena: 39,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kabel SAMSUNG USB C (M) na USB C (M) EP-DN975BBEGWW 5A 100W - crni 19,99€ Bazna cijena: 19,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Samsung Galaxy Buds 4 R540 - crne 179,99€ 33,34 % 119,99€ Bazna cijena: 179,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Trenutno nije raspoloživo. Privjesak Samsung Galaxy Smart Tag 2 T5600BBEGEU - crni 39,99€ Bazna cijena: 39,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! In ear slušalice s mikrofonom SAMSUNG EO-IC100BB stereo USB C - crne 27,99€ Bazna cijena: 27,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Previous Next NEWSLETTER Saznaj novosti i pogodnosti iz Svijeta medija! SVIJET MEDIJA D.O.O Podaci o tvrtki O nama Poslovanje Partnerstva Misija i vizija SmPRO Zaposli se u Svijetu medija UVJETI PRODAJE Privatnost i zaštita Uvjeti i pravila poslovanja Servis Newsletter Nagradni natječaji KAKO KUPOVATI Cijenik Načini dostave Načini plaćanja Raskid Ugovora POSLOVNICE I KONTAKT Poslovnice PRATITE NAS NAČINI PLAĆANJA mogućnost plaćanja do 24 rata saznaj više Sve navedene cijene su sa uračunatim PDV-om. Svijet Medija pokušava biti što precizniji u opisu proizvoda, ali ipak ne može garantirati da su opis, slika i tehnički podaci proizvoda u potpunosti točni. Copyright© 1994-2026 Svijet Medija d.o.o"
+}

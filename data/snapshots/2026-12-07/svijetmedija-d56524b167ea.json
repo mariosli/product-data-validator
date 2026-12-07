@@ -1,0 +1,175 @@
+{
+  "shop": "svijetmedija",
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-redmi-note-17-6gb-256gb-dual-sim-sky-teal/216374",
+  "fetchedAt": "2026-12-07T21:45:54.523Z",
+  "contentHash": "21b378e5cf7e80333bf357793ad1df3e6bd649b5c95068b696e3e93f224b4089",
+  "jsonLd": {
+    "@type": "Product",
+    "@id": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-redmi-note-17-6gb-256gb-dual-sim-sky-teal/216374#product",
+    "name": "Mobitel Smartphone Xiaomi Redmi Note 17 6GB 256GB dual SIM - sky teal",
+    "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-redmi-note-17-6gb-256gb-dual-sim-sky-teal/216374",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-redmi-note-17-6gb-256gb-dual-sim-sky-teal/216374",
+      "priceCurrency": "EUR",
+      "price": "267.99",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition",
+      "seller": {
+        "@id": "https://www.svijet-medija.hr/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "HR"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": "5.00",
+          "currency": "EUR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "HR"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 1,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 3,
+            "unitCode": "DAY"
+          }
+        }
+      },
+      "availableDeliveryMethod": [
+        "https://schema.org/ParcelService",
+        "https://schema.org/OnSitePickup"
+      ]
+    },
+    "description": "Upotpunite svoj stil i svakodnevicu pametnom tehnologijom koja će olakšati život, posao i svakodnevne navike. Redmi Note 17 4G donosi osvježen dizajn koji se lako uklapa u stil svakog korisnika. Izniman 6.99\" AMOLED zaslon s FHD+ rezolucijom od 2396 × 1080 px pruža oštar prikaz i živopisne boje, dok brzina osvježavanja od 120 Hz osigurava glatko i fluidno iskustvo pri pregledavanju omiljenog sadržaja. Uz svjetlinu do 1800 nita, sadržaj na zaslonu ostaje jasno vidljiv u različitim uvjetima osvjetljenja, bilo da se nalazite na otvorenom ili u zatvorenom prostoru. Za dodatnu udobnost tijekom dugotrajnog korištenja tu je i TÜV Rheinland Low Blue Light certifikat, koji pomaže smanjenju opterećenosti i umora očiju. Redmi Note 17 4G s lakoćom će zabilježiti sve najdraže trenutke s obiteljskog putovanja zahvaljujući glavnoj kameri od 50 MP s otvorom blende f/1.8. Za kvalitetne selfie fotografije i videozapise tu je prednja kamera od 16 MP s otvorom blende f/2.45. Stabilan i pouzdan rad osigurava Snapdragon 6s 4G Gen 2 procesor, koji donosi pouzdane performanse i energetske učinkovitosti. Uz kapacitet baterije od 7700 mAh, Redmi Note 17 4G omogućuje dugotrajan rad bez potrebe za čestim punjenjem, dok 45 W brzo punjenje omogućuje brzo nadopunjavanje baterije kada vam je najpotrebnije.",
+    "image": [
+      "https://images.svijet-medija.hr/img/216374-154/Xiaomi Redmi Note 17  teal.jpg",
+      "https://images.svijet-medija.hr/img/216374-154/Xiaomi Redmi Note 17  teal (1).jpg",
+      "https://images.svijet-medija.hr/img/216374-154/Xiaomi Redmi Note 17  teal (2).jpg",
+      "https://images.svijet-medija.hr/img/216374-154/Xiaomi Redmi Note 17  teal (3).jpg",
+      "https://images.svijet-medija.hr/img/216374-154/Xiaomi Redmi Note 17  teal (4).jpg"
+    ],
+    "sku": "216374-154",
+    "gtin13": "6932554425630",
+    "brand": {
+      "@type": "Brand",
+      "name": "Xiaomi"
+    },
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "Ekran",
+        "value": "6,99\""
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Rezolucija",
+        "value": "2396 x 1080"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Dual SIM support",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU tip",
+        "value": "Octa-Core"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "RAM",
+        "value": "6 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Operativni sustav",
+        "value": "Android"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Verzija Operativnog sustava",
+        "value": "Android 16"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Grafika",
+        "value": "Adreno 610"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interna memorija",
+        "value": "256 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Kamera",
+        "value": "50 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Prednja kamera",
+        "value": "16 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Mobilni internet (WWAN)",
+        "value": "4G"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "GPS",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "WLAN",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Bluetooth",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "USB",
+        "value": "USB Type-C"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Ulaz za memorijske kartice",
+        "value": "Micro SDXC"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Boja",
+        "value": "Plava"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Dimenzije (ŠxVxD)",
+        "value": "169,7 x 79,14 x 8,45 mm"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Težina",
+        "value": "224 g"
+      }
+    ]
+  },
+  "text": "Privola Pojedinosti O kolačićima Ova web-stranica koristi kolačiće Kolačiće upotrebljavamo kako bismo personalizirali sadržaj i oglase, omogućili značajke društvenih medija i analizirali promet. Isto tako, podatke o vašoj upotrebi naše web-lokacije dijelimo s partnerima za društvene medije, oglašavanje i analizu, a oni ih mogu kombinirati s drugim podacima koje ste im pružili ili koje su prikupili dok ste upotrebljavali njihove usluge. Odabir pristanka Nužni Za postavke Statistički Marketinški Uskrati Dopusti selektiranje Dopusti sve Skoči na glavni sadržaj Top menu Načini plaćanja Poslovnice Dostava Servis SmPRO O nama webshop 01 6399 222 Usporedi Favorit Prijava 0 Informatika i ured Kućna elektronika Kućanski aparati Satovi, Auto i mobilnost Gaming, igračke i dronovi BRAND SHOPOVI Akcije i novosti Početna Mobiteli Mobitel Smartphone Xiaomi Redmi Note 17 6GB 256GB dual SIM - sky teal Mobitel Smartphone Xiaomi Redmi Note 17 6GB 256GB dual SIM - sky teal 6,99\" 2396 x 1080 Octa-Core 6 GB Android Android 16 Uz promo kod jednokratno3 ostvarite 3% popusta za jednokratna plaćanja. Cijena: 267,99 € Za dodatni popust u košarici unesite jedan promo kod: JEDNOKRATNO3 -3% Ušteda 8,04 € Kopiraj kod Obročno plaćanje: 3 x 89,33€ | 6 x 44,67€ | 12 x 22,33€ Dodaj u košaricu Usporedi Favorit Raspoloživost: Raspoloživo odmah! Prikaži raspoloživost po poslovnicama Brend: Xiaomi Kataloški broj: Redmi Note 17 6/256 tirkizni Šifra art.: 216374 Informacijski list: (Informacijski list) Jamstvo: 24 mjeseca Vaša prava iz zakonskog jamstva Pogodnosti: Promo kod jednokratno3 −3% Preuzimanje u poslovnici Dostava: 5.00€( bez obzira na količinu ) (0) Napiši recenziju Zadnji put osvježeno: 07-12-2026 14:44:01 OPIS OPIS PROIZVODA Upotpunite svoj stil i svakodnevicu pametnom tehnologijom koja će olakšati život, posao i svakodnevne navike. Redmi Note 17 4G donosi osvježen dizajn koji se lako uklapa u stil svakog korisnika. Izniman 6.99\" AMOLED zaslon s FHD+ rezolucijom od 2396 × 1080 px pruža oštar prikaz i živopisne boje, dok brzina osvježavanja od 120 Hz osigurava glatko i fluidno iskustvo pri pregledavanju omiljenog sadržaja. Uz svjetlinu do 1800 nita, sadržaj na zaslonu ostaje jasno vidljiv u različitim uvjetima osvjetljenja, bilo da se nalazite na otvorenom ili u zatvorenom prostoru. Za dodatnu udobnost tijekom dugotrajnog korištenja tu je i TÜV Rheinland Low Blue Light certifikat, koji pomaže smanjenju opterećenosti i umora očiju. Redmi Note 17 4G s lakoćom će zabilježiti sve najdraže trenutke s obiteljskog putovanja zahvaljujući glavnoj kameri od 50 MP s otvorom blende f/1.8. Za kvalitetne selfie fotografije i videozapise tu je prednja kamera od 16 MP s otvorom blende f/2.45. Stabilan i pouzdan rad osigurava Snapdragon 6s 4G Gen 2 procesor, koji donosi pouzdane performanse i energetske učinkovitosti. Uz kapacitet baterije od 7700 mAh, Redmi Note 17 4G omogućuje dugotrajan rad bez potrebe za čestim punjenjem, dok 45 W brzo punjenje omogućuje brzo nadopunjavanje baterije kada vam je najpotrebnije. ZAŠTO OVAJ MODEL ZAŠTO ODABRATI OVAJ PROIZVOD? Ekran 6,99\" Rezolucija 2396 x 1080 Dual SIM support Da CPU tip Octa-Core RAM 6 GB Operativni sustav Android Verzija Operativnog sustava Android 16 TEHNOLOGIJE KLJUČNE TEHNOLOGIJE I PREDNOSTI Bluetooth Da USB USB Type-C Ekran 6,99\" Rezolucija 2396 x 1080 Dual SIM support Da CPU tip Octa-Core RAM 6 GB Operativni sustav Android DETALJNE TEHNIČKE SPECIFIKACIJE Ekran 6,99\" Rezolucija 2396 x 1080 Dual SIM support Da CPU tip Octa-Core RAM 6 GB Operativni sustav Android Verzija Operativnog sustava Android 16 Grafika Adreno 610 Interna memorija 256 GB Kamera 50 MP Prednja kamera 16 MP Mobilni internet (WWAN) 4G GPS Da WLAN Da Bluetooth Da USB USB Type-C Ulaz za memorijske kartice Micro SDXC NFC Ne Boja Plava Dimenzije (ŠxVxD) 169,7 x 79,14 x 8,45 mm Težina 224 g CPU model CPU brzina Razlučivost kamere PITANJA ČESTO POSTAVLJANA PITANJA Mogu li preuzeti proizvod u poslovnici? Da. Preuzimanje u poslovnici je besplatno. Odaberite poslovnicu pri naručivanju; termin ovisi o raspoloživosti na toj lokaciji. Poslovnice Kolika je cijena dostave? Je li Mobitel Smartphone Xiaomi Redmi Note 17 6GB 256GB dual SIM - sky teal raspoloživ? Koja je šifra artikla? Kolika je trenutna cijena? Kako mogu vratiti proizvod? RECENZIJE Kako biste ostavili recenziju, molimo prijavite se NEWSLETTER Saznaj novosti i pogodnosti iz Svijeta medija! SVIJET MEDIJA D.O.O Podaci o tvrtki O nama Poslovanje Partnerstva Misija i vizija SmPRO Zaposli se u Svijetu medija UVJETI PRODAJE Privatnost i zaštita Uvjeti i pravila poslovanja Servis Newsletter Nagradni natječaji KAKO KUPOVATI Cijenik Načini dostave Načini plaćanja Raskid Ugovora POSLOVNICE I KONTAKT Poslovnice PRATITE NAS NAČINI PLAĆANJA mogućnost plaćanja do 24 rata saznaj više Sve navedene cijene su sa uračunatim PDV-om. Svijet Medija pokušava biti što precizniji u opisu proizvoda, ali ipak ne može garantirati da su opis, slika i tehnički podaci proizvoda u potpunosti točni. Copyright© 1994-2026 Svijet Medija d.o.o"
+}

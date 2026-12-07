@@ -1,0 +1,179 @@
+{
+  "shop": "svijetmedija",
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-a27-5g-a276-8gb-256gb-dual-sim-crni/214976",
+  "fetchedAt": "2026-12-07T21:43:37.479Z",
+  "contentHash": "87dbc008185471c59b85164f7ff8790367ed80c0f96c727699a841006255b82e",
+  "jsonLd": {
+    "@type": "Product",
+    "@id": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-a27-5g-a276-8gb-256gb-dual-sim-crni/214976#product",
+    "name": "Mobitel Smartphone Samsung Galaxy A27 5G A276 8GB 256GB dual SIM - crni",
+    "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-a27-5g-a276-8gb-256gb-dual-sim-crni/214976",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-a27-5g-a276-8gb-256gb-dual-sim-crni/214976",
+      "priceCurrency": "EUR",
+      "price": "359.99",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition",
+      "seller": {
+        "@id": "https://www.svijet-medija.hr/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "HR"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": "5.00",
+          "currency": "EUR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "HR"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 1,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 3,
+            "unitCode": "DAY"
+          }
+        }
+      },
+      "availableDeliveryMethod": [
+        "https://schema.org/ParcelService",
+        "https://schema.org/OnSitePickup"
+      ]
+    },
+    "description": "Samsung Galaxy A27 5G osmišljen je za korisnike koji od pametnog telefona očekuju više – moderan izgled, brzo i pouzdano povezivanje te ugodno iskustvo korištenja u svakodnevnim situacijama. Bez obzira koristite li ga za posao, društvene mreže, fotografiranje ili zabavu, ovaj model pruža fluidan rad i jednostavno upravljanje svim omiljenim aplikacijama. Atraktivan dizajn i kvalitetna izrada daju uređaju premium dojam, dok prostrani zaslon pruža živopisnu sliku i izvrsnu preglednost prilikom gledanja filmova, igranja ili pregledavanja sadržaja. Napredan sustav kamera omogućuje snimanje detaljnih fotografija i videozapisa, kako u dnevnim tako i u večernjim uvjetima, uz brojne pametne značajke koje dodatno unapređuju svaki kadar. Uz podršku za 5G mrežu, surfanje internetom, streaming i preuzimanje sadržaja odvijaju se brzo i bez zastoja. Dugotrajna baterija prati vaš tempo tijekom cijelog dana, a brzo punjenje omogućuje da se u kratkom vremenu vratite svojim obavezama ili zabavi.",
+    "image": [
+      "https://images.svijet-medija.hr/img/214976-154/Samsung Galaxy A27.jpg",
+      "https://images.svijet-medija.hr/img/214976-154/1blk.jpg",
+      "https://images.svijet-medija.hr/img/214976-154/2blk.jpg",
+      "https://images.svijet-medija.hr/img/214976-154/3blk.jpg",
+      "https://images.svijet-medija.hr/img/214976-154/4blk.jpg",
+      "https://images.svijet-medija.hr/img/214976-154/5blk.jpg",
+      "https://images.svijet-medija.hr/img/214976-154/6blk.jpg",
+      "https://images.svijet-medija.hr/img/214976-154/7blk.jpg",
+      "https://images.svijet-medija.hr/img/214976-154/8blk.jpg"
+    ],
+    "sku": "214976-154",
+    "gtin13": "8806099353438",
+    "brand": {
+      "@type": "Brand",
+      "name": "Samsung"
+    },
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "Ekran",
+        "value": "6,7\""
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Rezolucija",
+        "value": "1080 x 2340"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Dual SIM support",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU tip",
+        "value": "Octa-Core"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU model",
+        "value": "4 x Cortex-A78 + 4 x Cortex-A55"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU brzina",
+        "value": "4 x 2.4 GHz + 4 x 1.8 GHz"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Operativni sustav",
+        "value": "Android"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Verzija Operativnog sustava",
+        "value": "Android 16"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Grafika",
+        "value": "Adreno 710"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interna memorija",
+        "value": "256 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Kamera",
+        "value": "50 MP + 5 MP + 2 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Prednja kamera",
+        "value": "12 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Mobilni internet (WWAN)",
+        "value": "5G"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "GPS",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "WLAN",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Bluetooth",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "USB",
+        "value": "USB Type-C"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Ulaz za memorijske kartice",
+        "value": "Micro SDXC"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Boja",
+        "value": "Crna"
+      }
+    ]
+  },
+  "text": "Privola Pojedinosti O kolačićima Ova web-stranica koristi kolačiće Kolačiće upotrebljavamo kako bismo personalizirali sadržaj i oglase, omogućili značajke društvenih medija i analizirali promet. Isto tako, podatke o vašoj upotrebi naše web-lokacije dijelimo s partnerima za društvene medije, oglašavanje i analizu, a oni ih mogu kombinirati s drugim podacima koje ste im pružili ili koje su prikupili dok ste upotrebljavali njihove usluge. Odabir pristanka Nužni Za postavke Statistički Marketinški Uskrati Dopusti selektiranje Dopusti sve Skoči na glavni sadržaj Top menu Načini plaćanja Poslovnice Dostava Servis SmPRO O nama webshop 01 6399 222 Usporedi Favorit Prijava 0 Informatika i ured Kućna elektronika Kućanski aparati Satovi, Auto i mobilnost Gaming, igračke i dronovi BRAND SHOPOVI Akcije i novosti Početna Mobiteli Mobitel Smartphone Samsung Galaxy A27 5G A276 8GB 256GB dual SIM - crni Previous Next Mobitel Smartphone Samsung Galaxy A27 5G A276 8GB 256GB dual SIM - crni 6,7\" 1080 x 2340 Octa-Core 4 x Cortex-A78 + 4 x Cortex-A55 4 x 2.4 GHz + 4 x 1.8 GHz 8 GB Uz promo kod jednokratno3 ostvarite 3% popusta za jednokratna plaćanja. AKCIJA -22,24% 359,99 € Ušteda: 103,00 € Redovna cijena: 462,99 € Najniža cijena tijekom razdoblja od 30 dana prije provođenja posebnog oblika prodaje. (Vrijedi od 01-11-26 do 30-12-2026) Bazna cijena: 462,99€ na dan 10.09.2026 Za dodatni popust u košarici unesite jedan promo kod: JEDNOKRATNO3 -3% Ušteda 10,80 € Kopiraj kod Obročno plaćanje: 3 x 120,00€ | 6 x 60,00€ | 12 x 30,00€ Dodaj u košaricu Usporedi Favorit Raspoloživost: Raspoloživo odmah! Prikaži raspoloživost po poslovnicama Brend: Samsung Kataloški broj: SM-A276BZKCEUE Šifra art.: 214976 Informacijski list: (Informacijski list) Jamstvo: 24 mjeseca Vaša prava iz zakonskog jamstva Pogodnosti: Promo kod jednokratno3 −3% Preuzimanje u poslovnici Akcija Dostava: 5.00€( bez obzira na količinu ) (0) Napiši recenziju Zadnji put osvježeno: 05-12-2026 13:44:01 OPIS OPIS PROIZVODA Samsung Galaxy A27 5G osmišljen je za korisnike koji od pametnog telefona očekuju više – moderan izgled, brzo i pouzdano povezivanje te ugodno iskustvo korištenja u svakodnevnim situacijama. Bez obzira koristite li ga za posao, društvene mreže, fotografiranje ili zabavu, ovaj model pruža fluidan rad i jednostavno upravljanje svim omiljenim aplikacijama. Atraktivan dizajn i kvalitetna izrada daju uređaju premium dojam, dok prostrani zaslon pruža živopisnu sliku i izvrsnu preglednost prilikom gledanja filmova, igranja ili pregledavanja sadržaja. Napredan sustav kamera omogućuje snimanje detaljnih fotografija i videozapisa, kako u dnevnim tako i u večernjim uvjetima, uz brojne pametne značajke koje dodatno unapređuju svaki kadar. Uz podršku za 5G mrežu, surfanje internetom, streaming i preuzimanje sadržaja odvijaju se brzo i bez zastoja. Dugotrajna baterija prati vaš tempo tijekom cijelog dana, a brzo punjenje omogućuje da se u kratkom vremenu vratite svojim obavezama ili zabavi. ZAŠTO OVAJ MODEL ZAŠTO ODABRATI OVAJ PROIZVOD? Ekran 6,7\" Rezolucija 1080 x 2340 Dual SIM support Da CPU tip Octa-Core CPU model 4 x Cortex-A78 + 4 x Cortex-A55 CPU brzina 4 x 2.4 GHz + 4 x 1.8 GHz RAM 8 GB TEHNOLOGIJE KLJUČNE TEHNOLOGIJE I PREDNOSTI Bluetooth Da USB USB Type-C Ekran 6,7\" Rezolucija 1080 x 2340 Dual SIM support Da CPU tip Octa-Core CPU model 4 x Cortex-A78 + 4 x Cortex-A55 CPU brzina 4 x 2.4 GHz + 4 x 1.8 GHz DETALJNE TEHNIČKE SPECIFIKACIJE Ekran 6,7\" Rezolucija 1080 x 2340 Dual SIM support Da CPU tip Octa-Core CPU model 4 x Cortex-A78 + 4 x Cortex-A55 CPU brzina 4 x 2.4 GHz + 4 x 1.8 GHz RAM 8 GB Operativni sustav Android Verzija Operativnog sustava Android 16 Grafika Adreno 710 Interna memorija 256 GB Kamera 50 MP + 5 MP + 2 MP Prednja kamera 12 MP Mobilni internet (WWAN) 5G GPS Da WLAN Da Bluetooth Da USB USB Type-C Ulaz za memorijske kartice Micro SDXC Boja Crna Dimenzije (ŠxVxD) 162,4 x 78,2 x 7,8 mm Težina 200 g Razlučivost kamere NFC USPOREDBA USPOREDITE SLIČNE PROIZVODE Značajka Mobitel Smartphone Samsung Galaxy A27 5G… Ovaj model Kućni punjač za mobitel SAMSUNG Europlug… Dodaj u košaricu Kabel SAMSUNG USB C Dodaj u košaricu Bežične True wireless Bluetooth slušalic… Dodaj u košaricu Privjesak Samsung Galaxy Smart Tag 2 T56… Nije raspoloživo Cijena 359,99 € 24,99 € 17,99 € 85,99 € 39,99 € Boja Crna — Crna Siva — PITANJA ČESTO POSTAVLJANA PITANJA Mogu li preuzeti proizvod u poslovnici? Da. Preuzimanje u poslovnici je besplatno. Odaberite poslovnicu pri naručivanju; termin ovisi o raspoloživosti na toj lokaciji. Poslovnice Kolika je cijena dostave? Je li Mobitel Smartphone Samsung Galaxy A27 5G A276 8GB 256GB dual SIM - crni raspoloživ? Koja je šifra artikla? Kolika je trenutna cijena? Kako mogu vratiti proizvod? RECENZIJE Kako biste ostavili recenziju, molimo prijavite se Povezani proizvodi Raspoloživo odmah! Kabel SAMSUNG USB C (M) na USB C (M) EP-DX310JBEGEU 3A 1.8m - crni 17,99€ Bazna cijena: 17,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Samsung Galaxy Buds 3 FE R420 - Silver 129,99€ 33,85 % 85,99€ Bazna cijena: 129,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Trenutno nije raspoloživo. Privjesak Samsung Galaxy Smart Tag 2 T5600BBEGEU - crni 39,99€ Bazna cijena: 39,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! In ear slušalice s mikrofonom SAMSUNG EO-IC100BB stereo USB C - crne 27,99€ Bazna cijena: 27,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Auto punjač za mobitel SAMSUNG Auto Dual Port Fast Charge USB A (Ž) i USB C (Ž) 40W EP-L4020NBEGEU 33,99€ Bazna cijena: 33,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kućni punjač za mobitel SAMSUNG Europlug na USB C (Ž) 25W EP-T2510NBEGEU - crni 24,99€ Bazna cijena: 24,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kabel SAMSUNG USB C (M) na USB C (M) EP-DX310JBEGEU 3A 1.8m - crni 17,99€ Bazna cijena: 17,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Samsung Galaxy Buds 3 FE R420 - Silver 129,99€ 33,85 % 85,99€ Bazna cijena: 129,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Trenutno nije raspoloživo. Privjesak Samsung Galaxy Smart Tag 2 T5600BBEGEU - crni 39,99€ Bazna cijena: 39,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! In ear slušalice s mikrofonom SAMSUNG EO-IC100BB stereo USB C - crne 27,99€ Bazna cijena: 27,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Auto punjač za mobitel SAMSUNG Auto Dual Port Fast Charge USB A (Ž) i USB C (Ž) 40W EP-L4020NBEGEU 33,99€ Bazna cijena: 33,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kućni punjač za mobitel SAMSUNG Europlug na USB C (Ž) 25W EP-T2510NBEGEU - crni 24,99€ Bazna cijena: 24,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kabel SAMSUNG USB C (M) na USB C (M) EP-DX310JBEGEU 3A 1.8m - crni 17,99€ Bazna cijena: 17,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Bežične True wireless Bluetooth slušalice s mikrofonom Samsung Galaxy Buds 3 FE R420 - Silver 129,99€ 33,85 % 85,99€ Bazna cijena: 129,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Trenutno nije raspoloživo. Privjesak Samsung Galaxy Smart Tag 2 T5600BBEGEU - crni 39,99€ Bazna cijena: 39,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! In ear slušalice s mikrofonom SAMSUNG EO-IC100BB stereo USB C - crne 27,99€ Bazna cijena: 27,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Previous Next NEWSLETTER Saznaj novosti i pogodnosti iz Svijeta medija! SVIJET MEDIJA D.O.O Podaci o tvrtki O nama Poslovanje Partnerstva Misija i vizija SmPRO Zaposli se u Svijetu medija UVJETI PRODAJE Privatnost i zaštita Uvjeti i pravila poslovanja Servis Newsletter Nagradni natječaji KAKO KUPOVATI Cijenik Načini dostave Načini plaćanja Raskid Ugovora POSLOVNICE I KONTAKT Poslovnice PRATITE NAS NAČINI PLAĆANJA mogućnost plaćanja do 24 rata saznaj više Sve navedene cijene su sa uračunatim PDV-om. Svijet Medija pokušava biti što precizniji u opisu proizvoda, ali ipak ne može garantirati da su opis, slika i tehnički podaci proizvoda u potpunosti točni. Copyright© 1994-2026 Svijet Medija d.o.o"
+}

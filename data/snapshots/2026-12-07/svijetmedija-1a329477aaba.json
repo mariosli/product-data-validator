@@ -1,0 +1,173 @@
+{
+  "shop": "svijetmedija",
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-16e-128gb-black-md1q4sxa/129978",
+  "fetchedAt": "2026-12-07T21:26:06.033Z",
+  "contentHash": "8bcc23c1b46f3e5e3be9cad8574d846a1ccc1f98c36e77c84fa600f7d035afa5",
+  "jsonLd": {
+    "@type": "Product",
+    "@id": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-16e-128gb-black-md1q4sxa/129978#product",
+    "name": "Mobitel Smartphone Apple iPhone 16e 128GB - Black (MD1Q4SX/A)",
+    "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-16e-128gb-black-md1q4sxa/129978",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-16e-128gb-black-md1q4sxa/129978",
+      "priceCurrency": "EUR",
+      "price": "759.99",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition",
+      "seller": {
+        "@id": "https://www.svijet-medija.hr/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "HR"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": "5.00",
+          "currency": "EUR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "HR"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 1,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 3,
+            "unitCode": "DAY"
+          }
+        }
+      },
+      "availableDeliveryMethod": [
+        "https://schema.org/ParcelService",
+        "https://schema.org/OnSitePickup"
+      ]
+    },
+    "description": "iPhone 16e ima nevjerojatan dizajn — iznutra i izvana — i dostupan je u elegantnoj crnoj ili bijeloj završnici. Prednja strana iPhonea 16e zaštićena je Ceramic Shieldom, koji je čvršći od bilo kojeg stakla pametnog telefona i spreman je nositi se sa svim onim situacijama iz stvarnog života. S pritiskom možete koristiti vizualnu inteligenciju, nazvati svog najboljeg prijatelja, pokrenuti svoju omiljenu aplikaciju i još mnogo toga. iPhone 16e ima USB-C, priključak za punjenje i povezivanje drugih Apple uređaja i širok izbor dodataka. Koristite Face ID za sigurno otključavanje, prijavu u aplikacije i plaćanje samo jednim pogledom. S istim velikim omjerom kontrasta kao na iPhoneu 16 , briljantan OLED zaslon od ruba do ruba na iPhoneu 16e savršen je za gledanje emisija, igranje igrica ili čitanje. iPhone 16e ima izuzetno trajanje baterije — do 6 sati duže nego iPhone 11, i do 12 sati duže nego iPhone SE. To je najbolje trajanje baterije u iPhoneu ove veličine. Izvanredna energetska učinkovitost Apple silikona — uključujući prvi modem koji je dizajnirao Apple, C1 — i iOS znači da iPhone 16e ima do 26 sati reprodukcije videa. 3 To je više vremena za slanje poruka, pregledavanje i gledanje filmova i emisija.",
+    "image": [
+      "https://images.svijet-medija.hr/img/129978-154/iPhone 16e black.jpg",
+      "https://images.svijet-medija.hr/img/129978-154/iPhone 16e black (1).jpg",
+      "https://images.svijet-medija.hr/img/129978-154/iPhone 16e black (2).jpg"
+    ],
+    "sku": "129978-154",
+    "gtin12": "195950051131",
+    "brand": {
+      "@type": "Brand",
+      "name": "Apple"
+    },
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "Ekran",
+        "value": "6,1\""
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Rezolucija",
+        "value": "2532 x 1170"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Dual SIM support",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU tip",
+        "value": "Hexa-Core"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU brzina",
+        "value": "2 x 4.04 GHz + 4 x 2.2 GHz"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Operativni sustav",
+        "value": "iOS"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Verzija Operativnog sustava",
+        "value": "iOS 18"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Grafika",
+        "value": "Apple GPU"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interna memorija",
+        "value": "128 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Kamera",
+        "value": "48 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Prednja kamera",
+        "value": "12 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Mobilni internet (WWAN)",
+        "value": "5G"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "GPS",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "WLAN",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Bluetooth",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "USB",
+        "value": "USB Type-C"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "NFC",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Boja",
+        "value": "Crna"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Dimenzije (ŠxVxD)",
+        "value": "146.7 x 71.5 x 7.8 mm"
+      }
+    ]
+  },
+  "text": "Privola Pojedinosti O kolačićima Ova web-stranica koristi kolačiće Kolačiće upotrebljavamo kako bismo personalizirali sadržaj i oglase, omogućili značajke društvenih medija i analizirali promet. Isto tako, podatke o vašoj upotrebi naše web-lokacije dijelimo s partnerima za društvene medije, oglašavanje i analizu, a oni ih mogu kombinirati s drugim podacima koje ste im pružili ili koje su prikupili dok ste upotrebljavali njihove usluge. Odabir pristanka Nužni Za postavke Statistički Marketinški Uskrati Dopusti selektiranje Dopusti sve Skoči na glavni sadržaj Top menu Načini plaćanja Poslovnice Dostava Servis SmPRO O nama webshop 01 6399 222 Usporedi Favorit Prijava 0 Informatika i ured Kućna elektronika Kućanski aparati Satovi, Auto i mobilnost Gaming, igračke i dronovi BRAND SHOPOVI Akcije i novosti Početna Mobiteli Mobitel Smartphone Apple iPhone 16e 128GB - Black (MD1Q4SX/A) Mobitel Smartphone Apple iPhone 16e 128GB - Black (MD1Q4SX/A) 6,1\" 2532 x 1170 Hexa-Core 2 x 4.04 GHz + 4 x 2.2 GHz 8 GB iOS Uz promo kod jednokratno3 ostvarite 3% popusta za jednokratna plaćanja. Cijena: 759,99 € Bazna cijena: 649,99€ na dan 10.09.2026 Za dodatni popust u košarici unesite jedan promo kod: JEDNOKRATNO3 -3% Ušteda 22,80 € Kopiraj kod Obročno plaćanje: 3 x 253,33€ | 6 x 126,67€ | 12 x 63,33€ Dodaj u košaricu Usporedi Favorit Raspoloživost: Raspoloživo odmah! Prikaži raspoloživost po poslovnicama Brend: Apple Kataloški broj: md1q4sx/a Šifra art.: 129978 Informacijski list: (Informacijski list) Jamstvo: 24 mjeseca fizičke, 12 mjeseci pravne Vaša prava iz zakonskog jamstva Pogodnosti: Promo kod jednokratno3 −3% Preuzimanje u poslovnici Dostava: 5.00€( bez obzira na količinu ) (0) Napiši recenziju Zadnji put osvježeno: 07-12-2026 19:30:01 OPIS OPIS PROIZVODA iPhone 16e ima nevjerojatan dizajn — iznutra i izvana — i dostupan je u elegantnoj crnoj ili bijeloj završnici. Prednja strana iPhonea 16e zaštićena je Ceramic Shieldom, koji je čvršći od bilo kojeg stakla pametnog telefona i spreman je nositi se sa svim onim situacijama iz stvarnog života. S pritiskom možete koristiti vizualnu inteligenciju, nazvati svog najboljeg prijatelja, pokrenuti svoju omiljenu aplikaciju i još mnogo toga. iPhone 16e ima USB-C, priključak za punjenje i povezivanje drugih Apple uređaja i širok izbor dodataka. Koristite Face ID za sigurno otključavanje, prijavu u aplikacije i plaćanje samo jednim pogledom. S istim velikim omjerom kontrasta kao na iPhoneu 16 , briljantan OLED zaslon od ruba do ruba na iPhoneu 16e savršen je za gledanje emisija, igranje igrica ili čitanje. iPhone 16e ima izuzetno trajanje baterije — do 6 sati duže nego iPhone 11, i do 12 sati duže nego iPhone SE. To je najbolje trajanje baterije u iPhoneu ove veličine. Izvanredna energetska učinkovitost Apple silikona — uključujući prvi modem koji je dizajnirao Apple, C1 — i iOS znači da iPhone 16e ima do 26 sati reprodukcije videa. 3 To je više vremena za slanje poruka, pregledavanje i gledanje filmova i emisija. ZAŠTO OVAJ MODEL ZAŠTO ODABRATI OVAJ PROIZVOD? Ekran 6,1\" Rezolucija 2532 x 1170 Dual SIM support Da CPU tip Hexa-Core CPU brzina 2 x 4.04 GHz + 4 x 2.2 GHz RAM 8 GB Operativni sustav iOS TEHNOLOGIJE KLJUČNE TEHNOLOGIJE I PREDNOSTI Bluetooth Da USB USB Type-C NFC Da Ekran 6,1\" Rezolucija 2532 x 1170 Dual SIM support Da CPU tip Hexa-Core CPU brzina 2 x 4.04 GHz + 4 x 2.2 GHz DETALJNE TEHNIČKE SPECIFIKACIJE Ekran 6,1\" Rezolucija 2532 x 1170 Dual SIM support Da CPU tip Hexa-Core CPU brzina 2 x 4.04 GHz + 4 x 2.2 GHz RAM 8 GB Operativni sustav iOS Verzija Operativnog sustava iOS 18 Grafika Apple GPU Interna memorija 128 GB Kamera 48 MP Prednja kamera 12 MP Mobilni internet (WWAN) 5G GPS Da WLAN Da Bluetooth Da USB USB Type-C Ulaz za memorijske kartice Ne NFC Da Boja Crna Dimenzije (ŠxVxD) 146.7 x 71.5 x 7.8 mm Težina 167 g CPU model Razlučivost kamere Link na stranicu proizvođača link PITANJA ČESTO POSTAVLJANA PITANJA Mogu li preuzeti proizvod u poslovnici? Da. Preuzimanje u poslovnici je besplatno. Odaberite poslovnicu pri naručivanju; termin ovisi o raspoloživosti na toj lokaciji. Poslovnice Kolika je cijena dostave? Je li Mobitel Smartphone Apple iPhone 16e 128GB - Black (MD1Q4SX/A) raspoloživ? Koja je šifra artikla? Kolika je trenutna cijena? Kako mogu vratiti proizvod? RECENZIJE Kako biste ostavili recenziju, molimo prijavite se NEWSLETTER Saznaj novosti i pogodnosti iz Svijeta medija! SVIJET MEDIJA D.O.O Podaci o tvrtki O nama Poslovanje Partnerstva Misija i vizija SmPRO Zaposli se u Svijetu medija UVJETI PRODAJE Privatnost i zaštita Uvjeti i pravila poslovanja Servis Newsletter Nagradni natječaji KAKO KUPOVATI Cijenik Načini dostave Načini plaćanja Raskid Ugovora POSLOVNICE I KONTAKT Poslovnice PRATITE NAS NAČINI PLAĆANJA mogućnost plaćanja do 24 rata saznaj više Sve navedene cijene su sa uračunatim PDV-om. Svijet Medija pokušava biti što precizniji u opisu proizvoda, ali ipak ne može garantirati da su opis, slika i tehnički podaci proizvoda u potpunosti točni. Copyright© 1994-2026 Svijet Medija d.o.o"
+}

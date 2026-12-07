@@ -1,0 +1,177 @@
+{
+  "shop": "svijetmedija",
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-honor-400-5g-8gb-512gb-dual-sim-desert-gold/176850",
+  "fetchedAt": "2026-12-07T21:25:15.992Z",
+  "contentHash": "33f2e6ee37984d50f807b21cb0a9239d520f36fe742cee3a003413bfb4e6be27",
+  "jsonLd": {
+    "@type": "Product",
+    "@id": "https://www.svijet-medija.hr/art/mobitel-smartphone-honor-400-5g-8gb-512gb-dual-sim-desert-gold/176850#product",
+    "name": "Mobitel Smartphone Honor 400 5G 8GB 512GB dual SIM - Desert Gold",
+    "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-honor-400-5g-8gb-512gb-dual-sim-desert-gold/176850",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-honor-400-5g-8gb-512gb-dual-sim-desert-gold/176850",
+      "priceCurrency": "EUR",
+      "price": "565.99",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition",
+      "seller": {
+        "@id": "https://www.svijet-medija.hr/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "HR"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": "5.00",
+          "currency": "EUR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "HR"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 1,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 3,
+            "unitCode": "DAY"
+          }
+        }
+      },
+      "availableDeliveryMethod": [
+        "https://schema.org/ParcelService",
+        "https://schema.org/OnSitePickup"
+      ]
+    },
+    "description": "Honor 400 donosi moderan i sofisticiran dizajn, savršen za one koji cijene stil i jednostavnost. Bilo da ga koristite za posao, zabavu ili svakodnevne aktivnosti, ovaj pametni telefon pruža pouzdano i ugodno korisničko iskustvo. Zahvaljujući svojoj uravnoteženoj kombinaciji dizajna i funkcionalnosti, Honor 400 je odličan izbor za sve koji žele moderan i praktičan uređaj za svakodnevnu upotrebu.",
+    "image": [
+      "https://images.svijet-medija.hr/img/176850-154/Desert Gold 1.jpg",
+      "https://images.svijet-medija.hr/img/176850-154/Desert Gold 2.jpg",
+      "https://images.svijet-medija.hr/img/176850-154/Desert Gold 3.jpg",
+      "https://images.svijet-medija.hr/img/176850-154/Desert Gold 4.jpg",
+      "https://images.svijet-medija.hr/img/176850-154/Desert Gold 5.jpg",
+      "https://images.svijet-medija.hr/img/176850-154/Desert Gold 6.jpg",
+      "https://images.svijet-medija.hr/img/176850-154/Desert Gold 7.jpg"
+    ],
+    "sku": "176850-154",
+    "gtin13": "6936520867615",
+    "brand": {
+      "@type": "Brand",
+      "name": "Honor"
+    },
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "Ekran",
+        "value": "6,55\""
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Rezolucija",
+        "value": "1264x2736"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Dual SIM support",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU tip",
+        "value": "Octa-Core"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU model",
+        "value": "1 x Cortex-A715 + 3 x Cortex-A715 + 4 x Cortex-A510"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "CPU brzina",
+        "value": "1 x 2.63 GHz + 3 x 2.4 GHz + 4 x 1.8 GHz"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Operativni sustav",
+        "value": "Android"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Verzija Operativnog sustava",
+        "value": "Android 15"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Grafika",
+        "value": "Adreno 720"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interna memorija",
+        "value": "512 GB"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Kamera",
+        "value": "200 MP + 12 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Prednja kamera",
+        "value": "50 MP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Mobilni internet (WWAN)",
+        "value": "5G"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "GPS",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "WLAN",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Bluetooth",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "USB",
+        "value": "USB Type-C"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "NFC",
+        "value": "Da"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Boja",
+        "value": "Zlatna"
+      }
+    ]
+  },
+  "text": "Privola Pojedinosti O kolačićima Ova web-stranica koristi kolačiće Kolačiće upotrebljavamo kako bismo personalizirali sadržaj i oglase, omogućili značajke društvenih medija i analizirali promet. Isto tako, podatke o vašoj upotrebi naše web-lokacije dijelimo s partnerima za društvene medije, oglašavanje i analizu, a oni ih mogu kombinirati s drugim podacima koje ste im pružili ili koje su prikupili dok ste upotrebljavali njihove usluge. Odabir pristanka Nužni Za postavke Statistički Marketinški Uskrati Dopusti selektiranje Dopusti sve Skoči na glavni sadržaj Top menu Načini plaćanja Poslovnice Dostava Servis SmPRO O nama webshop 01 6399 222 Početna Mobiteli Mobitel Smartphone Honor 400 5G 8GB 512GB dual SIM - Desert Gold Mobitel Smartphone Honor 400 5G 8GB 512GB dual SIM - Desert Gold 6,55\" 1264x2736 Octa-Core 8 GB Android Android 15 Uz promo kod jednokratno3 ostvarite 3% popusta za jednokratna plaćanja. Cijena: 565,99 € Bazna cijena: 462,99€ na dan 10.09.2026 Za dodatni popust u košarici unesite jedan promo kod: JEDNOKRATNO3 -3% Ušteda 16,98 € Kopiraj kod Obročno plaćanje: 3 x 188,66€ | 6 x 94,33€ | 12 x 47,17€ Dodaj u košaricu Usporedi Favorit Raspoloživost: Raspoloživo odmah! Prikaži raspoloživost po poslovnicama Brend: Honor Kataloški broj: Honor 400 gold Šifra art.: 176850 Informacijski list: (Informacijski list) Jamstvo: 24 mjeseca Vaša prava iz zakonskog jamstva Pogodnosti: Promo kod jednokratno3 −3% Preuzimanje u poslovnici Dostava: 5.00€( bez obzira na količinu ) (0) Napiši recenziju Zadnji put osvježeno: 01-12-2026 20:30:01 OPIS OPIS PROIZVODA Honor 400 donosi moderan i sofisticiran dizajn, savršen za one koji cijene stil i jednostavnost. Bilo da ga koristite za posao, zabavu ili svakodnevne aktivnosti, ovaj pametni telefon pruža pouzdano i ugodno korisničko iskustvo. Zahvaljujući svojoj uravnoteženoj kombinaciji dizajna i funkcionalnosti, Honor 400 je odličan izbor za sve koji žele moderan i praktičan uređaj za svakodnevnu upotrebu. ZAŠTO OVAJ MODEL ZAŠTO ODABRATI OVAJ PROIZVOD? Ekran 6,55\" Rezolucija 1264x2736 Dual SIM support Da CPU tip Octa-Core CPU model 1 x Cortex-A715 + 3 x Cortex-A715 + 4 x Cortex-A510 CPU brzina 1 x 2.63 GHz + 3 x 2.4 GHz + 4 x 1.8 GHz RAM 8 GB TEHNOLOGIJE KLJUČNE TEHNOLOGIJE I PREDNOSTI Bluetooth Da USB USB Type-C NFC Da Ekran 6,55\" Rezolucija 1264x2736 Dual SIM support Da CPU tip Octa-Core CPU model 1 x Cortex-A715 + 3 x Cortex-A715 + 4 x Cortex-A510 DETALJNE TEHNIČKE SPECIFIKACIJE Ekran 6,55\" Rezolucija 1264x2736 Dual SIM support Da CPU tip Octa-Core CPU model 1 x Cortex-A715 + 3 x Cortex-A715 + 4 x Cortex-A510 CPU brzina 1 x 2.63 GHz + 3 x 2.4 GHz + 4 x 1.8 GHz RAM 8 GB Operativni sustav Android Verzija Operativnog sustava Android 15 Grafika Adreno 720 Interna memorija 512 GB Kamera 200 MP + 12 MP Prednja kamera 50 MP Mobilni internet (WWAN) 5G GPS Da WLAN Da Bluetooth Da USB USB Type-C Ulaz za memorijske kartice Ne NFC Da Boja Zlatna Dimenzije (ŠxVxD) 156,5 x 74,6 x 7,3 mm Težina 184 g Razlučivost kamere Link na stranicu proizvođača link USPOREDBA USPOREDITE SLIČNE PROIZVODE Značajka Mobitel Smartphone Honor 400 5G 8GB 512G… Ovaj model Bežične True wireless Bluetooth slušalic… Nije raspoloživo Kućni punjač za mobitel Honor Europlug n… Dodaj u košaricu Maskica za mobitel HONOR Choice 400 Case… Dodaj u košaricu Cijena 565,99 € 49,99 € 49,99 € 8,99 € Boja Zlatna Bijela — Crna PITANJA ČESTO POSTAVLJANA PITANJA Mogu li preuzeti proizvod u poslovnici? Da. Preuzimanje u poslovnici je besplatno. Odaberite poslovnicu pri naručivanju; termin ovisi o raspoloživosti na toj lokaciji. Poslovnice Kolika je cijena dostave? Je li Mobitel Smartphone Honor 400 5G 8GB 512GB dual SIM - Desert Gold raspoloživ? Koja je šifra artikla? Kolika je trenutna cijena? Kako mogu vratiti proizvod? RECENZIJE Kako biste ostavili recenziju, molimo prijavite se Povezani proizvodi Trenutno nije raspoloživo. Bežične True wireless Bluetooth slušalice s mikrofonom Honor Choice Earbuds X7i - bijele 49,99€ Bazna cijena: 49,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Kućni punjač za mobitel Honor Europlug na USB C (Ž) SuperCharge GaN Slim 100W 49,99€ Bazna cijena: 49,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit Raspoloživo odmah! Maskica za mobitel HONOR Choice 400 Case - crna 14,99€ 40,03 % 8,99€ Bazna cijena: 14,99€ na dan 10.09.2026 Dodaj u košaricu Usporedi Favorit NEWSLETTER Saznaj novosti i pogodnosti iz Svijeta medija! SVIJET MEDIJA D.O.O Podaci o tvrtki O nama Poslovanje Partnerstva Misija i vizija SmPRO Zaposli se u Svijetu medija UVJETI PRODAJE Privatnost i zaštita Uvjeti i pravila poslovanja Servis Newsletter Nagradni natječaji KAKO KUPOVATI Cijenik Načini dostave Načini plaćanja Raskid Ugovora POSLOVNICE I KONTAKT Poslovnice PRATITE NAS NAČINI PLAĆANJA mogućnost plaćanja do 24 rata saznaj više Sve navedene cijene su sa uračunatim PDV-om. Svijet Medija pokušava biti što precizniji u opisu proizvoda, ali ipak ne može garantirati da su opis, slika i tehnički podaci proizvoda u potpunosti točni. Copyright© 1994-2026 Svijet Medija d.o.o"
+}
