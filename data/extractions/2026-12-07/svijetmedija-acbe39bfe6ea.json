@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-a27-5g-a276-8gb-256gb-dual-sim-crni/214976",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy A27 5G",
+    "ramGb": 8,
+    "storageGb": 256,
+    "priceEur": 359.99,
+    "color": "crni"
+  },
+  "inputTokens": 5621,
+  "outputTokens": 60,
+  "costUsd": 0.0005921
+}

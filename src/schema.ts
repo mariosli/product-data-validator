@@ -10,6 +10,7 @@ export const Listing = z
     color: z.string().min(1).nullable(),
   })
   .strict();
+export type Listing = z.infer<typeof Listing>;
 
 // One product page as saved by the snapshot script. Raw and untrusted.
 export const PageSnapshot = z

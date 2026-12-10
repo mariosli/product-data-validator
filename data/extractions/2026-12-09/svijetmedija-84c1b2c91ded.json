@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-17-256gb-black-mg6j4sxa/208671",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone 17",
+    "ramGb": 8,
+    "storageGb": 256,
+    "priceEur": 1229.99,
+    "color": "Crna"
+  },
+  "inputTokens": 5414,
+  "outputTokens": 57,
+  "costUsd": 0.0005699
+}

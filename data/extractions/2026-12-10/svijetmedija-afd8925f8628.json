@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-17-512gb-black-mg6p4sxa/208676",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone 17",
+    "ramGb": 8,
+    "storageGb": 512,
+    "priceEur": 1469.99,
+    "color": "Black"
+  },
+  "inputTokens": 5493,
+  "outputTokens": 56,
+  "costUsd": 0.0005773000000000001
+}

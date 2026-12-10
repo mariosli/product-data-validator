@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-s26-s942b-12gb-512gb-dual-sim-nebesko-plavi/212007",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy S26",
+    "ramGb": 12,
+    "storageGb": 512,
+    "priceEur": 919.99,
+    "color": "nebesko plavi"
+  },
+  "inputTokens": 5443,
+  "outputTokens": 62,
+  "costUsd": 0.0005753
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-motorola-edge-60-pro-12gb-512gb-ds-pantone-shadow-green/207841",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Motorola",
+    "model": "Edge 60 Pro",
+    "ramGb": 12,
+    "storageGb": 512,
+    "priceEur": 429,
+    "color": "Shadow (green)"
+  },
+  "inputTokens": 4453,
+  "outputTokens": 64,
+  "costUsd": 0.0004773
+}

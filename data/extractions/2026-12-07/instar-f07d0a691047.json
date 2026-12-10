@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-nothing-phone-4a-pro-683-144hz-8gb-ram-128gb-memorija-/297035/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Nothing",
+    "model": "Phone (4a) Pro",
+    "ramGb": 8,
+    "storageGb": 128,
+    "priceEur": 619,
+    "color": "Grey"
+  },
+  "inputTokens": 4996,
+  "outputTokens": 61,
+  "costUsd": 0.0005301
+}

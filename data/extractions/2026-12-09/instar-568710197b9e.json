@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-samsung-galaxy-a37-67-120hz-6gb-ram-128gb-memorija-5g-a/307703/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy A37 5G",
+    "ramGb": 6,
+    "storageGb": 128,
+    "priceEur": 334.99,
+    "color": "Awesome Lavender"
+  },
+  "inputTokens": 5039,
+  "outputTokens": 470,
+  "costUsd": 0.0007389000000000001
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-xiaomi-redmi-17-69-120hz-4gb-ram-256gb-memorija-blue/319199/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Xiaomi",
+    "model": "Redmi 17",
+    "ramGb": 4,
+    "storageGb": 256,
+    "priceEur": 239,
+    "color": "Blue"
+  },
+  "inputTokens": 4283,
+  "outputTokens": 59,
+  "costUsd": 0.0004578
+}

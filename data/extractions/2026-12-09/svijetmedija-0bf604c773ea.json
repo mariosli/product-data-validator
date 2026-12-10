@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-z-fold-8-ultra-5g-f976-16gb-1tb-grafitna/215370",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy Z Fold 8 Ultra 5G",
+    "ramGb": 16,
+    "storageGb": 1024,
+    "priceEur": 2149.99,
+    "color": "grafitna"
+  },
+  "inputTokens": 5387,
+  "outputTokens": 74,
+  "costUsd": 0.0005757000000000001
+}

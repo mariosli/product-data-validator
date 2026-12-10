@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-motorola-razr-fold-16gb-512gb-pantone-lily-white-bijeli/215705",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Motorola",
+    "model": "Razr Fold",
+    "ramGb": 16,
+    "storageGb": 512,
+    "priceEur": 2199,
+    "color": "PANTONE Lily White (bijeli)"
+  },
+  "inputTokens": 4108,
+  "outputTokens": 70,
+  "costUsd": 0.0004458
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-z-fold-8-5g-f971-12gb-256gb-krem/215361",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy Z Fold 8 5G F971",
+    "ramGb": 12,
+    "storageGb": 256,
+    "priceEur": 1529.99,
+    "color": "krem"
+  },
+  "inputTokens": 5465,
+  "outputTokens": 68,
+  "costUsd": 0.0005805
+}

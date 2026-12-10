@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-a18-a185-4gb-128gb-dual-sim-plavi/216750",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy A18 A185",
+    "ramGb": 4,
+    "storageGb": 128,
+    "priceEur": 229.99,
+    "color": "Plava"
+  },
+  "inputTokens": 5522,
+  "outputTokens": 61,
+  "costUsd": 0.0005827
+}

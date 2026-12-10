@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-nothing-phone-3a-pro-677-120hz-12gb-ram-256gb-memorija-5/272009/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Nothing",
+    "model": "Phone 3a Pro",
+    "ramGb": 12,
+    "storageGb": 256,
+    "priceEur": 529,
+    "color": "Black"
+  },
+  "inputTokens": 4962,
+  "outputTokens": 59,
+  "costUsd": 0.0005257
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-motorola-edge-70-fusion-678-144hz-12gb-ram-256gb-memorija/307747/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Motorola",
+    "model": "Edge 70 Fusion",
+    "ramGb": 12,
+    "storageGb": 256,
+    "priceEur": 499,
+    "color": "Pantone Silhouette"
+  },
+  "inputTokens": 4922,
+  "outputTokens": 67,
+  "costUsd": 0.0005257
+}

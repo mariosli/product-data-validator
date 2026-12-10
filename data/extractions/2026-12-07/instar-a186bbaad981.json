@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-honor-magic-8-lite-679-120hz-8gb-ram-512gb-memorija-5g-/288181/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Honor",
+    "model": "Magic 8 Lite",
+    "ramGb": 8,
+    "storageGb": 512,
+    "priceEur": 499,
+    "color": "Green"
+  },
+  "inputTokens": 4781,
+  "outputTokens": 58,
+  "costUsd": 0.0005071
+}

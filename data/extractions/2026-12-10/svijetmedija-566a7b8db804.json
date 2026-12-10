@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-redmi-note-17-pro-max-5g-8gb-256gb-dual-sim-black/216612",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Xiaomi",
+    "model": "Redmi Note 17 Pro Max 5G",
+    "ramGb": 8,
+    "storageGb": 256,
+    "priceEur": 473.99,
+    "color": "black"
+  },
+  "inputTokens": 3459,
+  "outputTokens": 68,
+  "costUsd": 0.0003799
+}

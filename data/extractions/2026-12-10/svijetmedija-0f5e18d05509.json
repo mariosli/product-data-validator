@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-17t-pro-5g-12gb-512gb-dual-sim-plavi/214283",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Xiaomi",
+    "model": "17T Pro 5G",
+    "ramGb": 12,
+    "storageGb": 512,
+    "priceEur": 823.99,
+    "color": "Plava"
+  },
+  "inputTokens": 3578,
+  "outputTokens": 61,
+  "costUsd": 0.0003883
+}

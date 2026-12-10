@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-17-ultra-16gb-512gb-dual-sim-crni/212111",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Xiaomi",
+    "model": "17 Ultra",
+    "ramGb": 16,
+    "storageGb": 512,
+    "priceEur": 1545.99,
+    "color": "crni"
+  },
+  "inputTokens": 3521,
+  "outputTokens": 59,
+  "costUsd": 0.0003816
+}

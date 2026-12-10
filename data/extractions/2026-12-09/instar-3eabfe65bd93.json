@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-samsung-galaxy-a18-67-90hz-4gb-ram-128gb-memorija-black/322191/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy A18",
+    "ramGb": 4,
+    "storageGb": 128,
+    "priceEur": 234.99,
+    "color": "Black"
+  },
+  "inputTokens": 4478,
+  "outputTokens": 57,
+  "costUsd": 0.00047630000000000003
+}

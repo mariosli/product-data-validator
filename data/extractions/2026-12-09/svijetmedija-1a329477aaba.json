@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-16e-128gb-black-md1q4sxa/129978",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone 16e",
+    "ramGb": 8,
+    "storageGb": 128,
+    "priceEur": 759.99,
+    "color": "Black"
+  },
+  "inputTokens": 3550,
+  "outputTokens": 56,
+  "costUsd": 0.000383
+}

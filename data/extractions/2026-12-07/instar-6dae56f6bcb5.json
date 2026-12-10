@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-samsung-galaxy-a18-67-90hz-4gb-ram-128gb-memorija-silver/322193/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy A18",
+    "ramGb": 4,
+    "storageGb": 128,
+    "priceEur": 289,
+    "color": "Silver"
+  },
+  "inputTokens": 4638,
+  "outputTokens": 58,
+  "costUsd": 0.0004928
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-motorola-g53-65-120hz-4gb-ram-128gb-memorija-5g-ink-blu/324073/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Motorola",
+    "model": "Moto G53",
+    "ramGb": 4,
+    "storageGb": 128,
+    "priceEur": 149,
+    "color": "Ink Blue"
+  },
+  "inputTokens": 4422,
+  "outputTokens": 59,
+  "costUsd": 0.00047170000000000003
+}
