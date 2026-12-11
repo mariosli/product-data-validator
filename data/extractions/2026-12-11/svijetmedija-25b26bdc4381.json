@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-16-128gb-teal-myed3sxa/125860",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone 16",
+    "ramGb": 8,
+    "storageGb": 128,
+    "priceEur": 969.99,
+    "color": "Teal"
+  },
+  "inputTokens": 5661,
+  "outputTokens": 56,
+  "costUsd": 0.0005941000000000001
+}

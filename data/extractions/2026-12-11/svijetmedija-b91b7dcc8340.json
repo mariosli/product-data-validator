@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-redmi-17-4gb-256gb-dual-sim-crni/215791",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Xiaomi",
+    "model": "Redmi 17 4G",
+    "ramGb": 4,
+    "storageGb": 256,
+    "priceEur": 205.99,
+    "color": "crni"
+  },
+  "inputTokens": 3762,
+  "outputTokens": 61,
+  "costUsd": 0.0004067
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-nothing-phone-4a-678-120hz-8gb-ram-128gb-memorija-5g-/297039/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Nothing",
+    "model": "Phone (4a)",
+    "ramGb": 8,
+    "storageGb": 128,
+    "priceEur": 409,
+    "color": "White"
+  },
+  "inputTokens": 5123,
+  "outputTokens": 56,
+  "costUsd": 0.0005403000000000001
+}

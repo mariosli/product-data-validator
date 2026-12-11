@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-honor-600-pro-12gb-512gb-dual-sim-crni/213815",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Honor",
+    "model": "600 Pro",
+    "ramGb": 12,
+    "storageGb": 512,
+    "priceEur": 926.99,
+    "color": "crni"
+  },
+  "inputTokens": 3519,
+  "outputTokens": 54,
+  "costUsd": 0.00037890000000000005
+}

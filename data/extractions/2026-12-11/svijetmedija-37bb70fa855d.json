@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-17-pro-512gb-deep-blue-mg8n4sxa/208686",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone 17 Pro",
+    "ramGb": 12,
+    "storageGb": 512,
+    "priceEur": 1639.99,
+    "color": "Plava"
+  },
+  "inputTokens": 5613,
+  "outputTokens": 280,
+  "costUsd": 0.0007013000000000001
+}

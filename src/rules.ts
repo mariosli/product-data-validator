@@ -20,8 +20,8 @@ export function checkListing(listing: Listing, snap: PageSnapshot): Flag[] {
   }
 
   // 3. Price sanity for a smartphone
-  if (listing.priceEur !== null && (listing.priceEur < 50 || listing.priceEur > 3000)) {
-    flags.push({ rule: "priceRange", detail: `${listing.priceEur} EUR is outside 50-3000` });
+  if (listing.priceEur !== null && (listing.priceEur < 50 || listing.priceEur > 5000)) {
+    flags.push({ rule: "priceRange", detail: `${listing.priceEur} EUR is outside 50-5000` });
   }
 
   // 4. Every memory size in the shop's title must match the extracted RAM or storage

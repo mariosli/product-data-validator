@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-honor-magic-8-pro-12gb-512gb-dual-sim-sunrise-gold/210951",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Honor",
+    "model": "Magic 8 Pro",
+    "ramGb": 12,
+    "storageGb": 512,
+    "priceEur": 1339.99,
+    "color": "Sunrise Gold"
+  },
+  "inputTokens": 3718,
+  "outputTokens": 65,
+  "costUsd": 0.0004043
+}

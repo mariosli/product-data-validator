@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-honor-x5c-plus-674-90hz-4gb-ram-128gb-memorija-black/288636/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "HONOR",
+    "model": "X5c Plus",
+    "ramGb": 4,
+    "storageGb": 128,
+    "priceEur": 179,
+    "color": "Black"
+  },
+  "inputTokens": 4776,
+  "outputTokens": 56,
+  "costUsd": 0.0005056
+}

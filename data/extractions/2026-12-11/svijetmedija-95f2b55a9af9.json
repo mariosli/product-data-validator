@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-17-pro-1tb-silver-mg8p4sxa/208687",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone 17 Pro",
+    "ramGb": 12,
+    "storageGb": 1024,
+    "priceEur": 1919.99,
+    "color": "Srebrna"
+  },
+  "inputTokens": 5685,
+  "outputTokens": 64,
+  "costUsd": 0.0006005
+}

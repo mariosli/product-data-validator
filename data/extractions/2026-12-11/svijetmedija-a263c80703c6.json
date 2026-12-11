@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-honor-600-smart-5g-4gb-128gb-dual-sim-crni/215136",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Honor",
+    "model": "600 Smart 5G",
+    "ramGb": 4,
+    "storageGb": 128,
+    "priceEur": 205.99,
+    "color": "crni"
+  },
+  "inputTokens": 3660,
+  "outputTokens": 57,
+  "costUsd": 0.0003945
+}

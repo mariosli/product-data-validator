@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-18-pro-max-1tb-black-mjxx4sxa/216549",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone 18 Pro Max",
+    "ramGb": 12,
+    "storageGb": 1024,
+    "priceEur": 2619.99,
+    "color": "Black"
+  },
+  "inputTokens": 5434,
+  "outputTokens": 63,
+  "costUsd": 0.0005748999999999999
+}

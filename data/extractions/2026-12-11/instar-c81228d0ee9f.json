@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-xiaomi-redmi-note-17-5g-69-120hz-6gb-ram-256gb-memorija-/321938/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Xiaomi",
+    "model": "Redmi Note 17 5G",
+    "ramGb": 6,
+    "storageGb": 256,
+    "priceEur": 299,
+    "color": "Sky Teal"
+  },
+  "inputTokens": 4235,
+  "outputTokens": 67,
+  "costUsd": 0.000457
+}

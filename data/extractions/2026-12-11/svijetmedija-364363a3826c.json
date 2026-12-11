@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-a57-5g-a576b-8gb-128gb-dual-sim-svijetlo-plavi/212736",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy A57 5G",
+    "ramGb": 8,
+    "storageGb": 128,
+    "priceEur": 545.99,
+    "color": "svijetlo plavi"
+  },
+  "inputTokens": 5632,
+  "outputTokens": 66,
+  "costUsd": 0.0005962000000000001
+}

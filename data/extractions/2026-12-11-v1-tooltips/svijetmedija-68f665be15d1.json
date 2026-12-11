@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-honor-400-5g-8gb-512gb-dual-sim-desert-gold/176850",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Honor",
+    "model": "Honor 400 5G",
+    "ramGb": 8,
+    "storageGb": 512,
+    "priceEur": 565.99,
+    "color": "Zlatna"
+  },
+  "inputTokens": 3651,
+  "outputTokens": 60,
+  "costUsd": 0.0003951
+}

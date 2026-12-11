@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-nothing-phone-3a-lite-677-120hz-8gb-ram-128gb-memorija-5/285813/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Nothing",
+    "model": "Phone 3a Lite",
+    "ramGb": 8,
+    "storageGb": 128,
+    "priceEur": 329,
+    "color": "Black"
+  },
+  "inputTokens": 4933,
+  "outputTokens": 59,
+  "costUsd": 0.0005227999999999999
+}

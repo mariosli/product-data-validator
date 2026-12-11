@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-16-128gb-black-mye73sxa/125856",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone 16",
+    "ramGb": 8,
+    "storageGb": 128,
+    "priceEur": 969.99,
+    "color": "Crna"
+  },
+  "inputTokens": 5648,
+  "outputTokens": 56,
+  "costUsd": 0.0005928000000000001
+}

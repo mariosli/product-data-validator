@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-s26-fe-s741b-8gb-128gb-dual-sim-ljubicasti/216151",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy S26 FE",
+    "ramGb": 8,
+    "storageGb": 128,
+    "priceEur": 659.99,
+    "color": "ljubičasti"
+  },
+  "inputTokens": 5518,
+  "outputTokens": 64,
+  "costUsd": 0.0005838000000000001
+}

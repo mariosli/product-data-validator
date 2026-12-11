@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-16-128gb-white-mye93sxa/125857",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone 16",
+    "ramGb": 8,
+    "storageGb": 128,
+    "priceEur": 969.99,
+    "color": "White"
+  },
+  "inputTokens": 5536,
+  "outputTokens": 54,
+  "costUsd": 0.0005806
+}

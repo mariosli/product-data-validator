@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-motorola-edge-70-12gb-512gb-ds-pantone-bronze-green-broncano-zelena/209918",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Motorola",
+    "model": "Edge 70",
+    "ramGb": 12,
+    "storageGb": 512,
+    "priceEur": 549,
+    "color": "Bronze Green (brončano zelena)"
+  },
+  "inputTokens": 6212,
+  "outputTokens": 67,
+  "costUsd": 0.0006547
+}

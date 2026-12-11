@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-samsung-galaxy-a17-67-90-hz-4gb-ram-128gb-memorija-black/282831/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy A17",
+    "ramGb": 4,
+    "storageGb": 128,
+    "priceEur": 179.99,
+    "color": "Black"
+  },
+  "inputTokens": 4982,
+  "outputTokens": 57,
+  "costUsd": 0.0005267000000000001
+}

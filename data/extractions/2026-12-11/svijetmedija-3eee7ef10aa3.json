@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-17-pro-256gb-cosmic-orange-mg8h4sxa/208682",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone 17 Pro",
+    "ramGb": 12,
+    "storageGb": 256,
+    "priceEur": 1299.99,
+    "color": "Cosmic Orange"
+  },
+  "inputTokens": 5727,
+  "outputTokens": 66,
+  "costUsd": 0.0006057
+}
