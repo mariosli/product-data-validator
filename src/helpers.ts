@@ -18,6 +18,20 @@ export function sha256(text: string): string {
 }
 
 export async function pageText(page: Page): Promise<string> {
+  // Shops explain prices in tooltips ("lowest price in the last 30 days"), and innerText
+  // drops them. Write each tooltip into the page as text, right after its icon.
+  await page.evaluate(() => {
+    const tips = document.querySelectorAll('[data-toggle="tooltip"], [data-bs-toggle="tooltip"]');
+    for (const el of tips) {
+      const tip = (
+        el.getAttribute("data-original-title") ||
+        el.getAttribute("data-bs-original-title") ||
+        el.getAttribute("title") ||
+        ""
+      ).trim();
+      if (tip) el.insertAdjacentText("afterend", ` [info: ${tip}] `);
+    }
+  });
   const raw = await page.locator("body").innerText();
   return raw.replace(/\s+/g, " ").trim();
 }
