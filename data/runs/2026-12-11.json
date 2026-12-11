@@ -1,0 +1,95 @@
+{
+  "day": "2026-12-11",
+  "model": "claude-haiku-5-5",
+  "snapshots": 97,
+  "extracted": 97,
+  "withoutCatalogPrice": 0,
+  "inputTokens": 470839,
+  "outputTokens": 7368,
+  "costUsd": 0.0508,
+  "flagCounts": {
+    "knownLdDiscount": 10
+  },
+  "problems": [
+    {
+      "file": "instar-19120e084af2.json",
+      "url": "https://www.instar-informatika.hr/mobitel-motorola-g67-678-120hz-4gb-ram-128gb-memorija-5g-arctic/324074/product/",
+      "shop": "instar",
+      "rule": "knownLdDiscount",
+      "detail": "JSON-LD 246.05 = catalog 259 - 5%",
+      "known": true
+    },
+    {
+      "file": "instar-458a57dc004e.json",
+      "url": "https://www.instar-informatika.hr/mobitel-nothing-phone-3a-677-120hz-8gb-ram-128gb-memorija-5g-wh/272008/product/",
+      "shop": "instar",
+      "rule": "knownLdDiscount",
+      "detail": "JSON-LD 379.05 = catalog 399 - 5%",
+      "known": true
+    },
+    {
+      "file": "instar-47a2483a3ce9.json",
+      "url": "https://www.instar-informatika.hr/mobitel-nothing-phone-4a-678-120hz-8gb-ram-128gb-memorija-5g-/297039/product/",
+      "shop": "instar",
+      "rule": "knownLdDiscount",
+      "detail": "JSON-LD 388.55 = catalog 409 - 5%",
+      "known": true
+    },
+    {
+      "file": "instar-6d52655d37eb.json",
+      "url": "https://www.instar-informatika.hr/mobitel-honor-x5c-plus-674-90hz-4gb-ram-128gb-memorija-blue/288637/product/",
+      "shop": "instar",
+      "rule": "knownLdDiscount",
+      "detail": "JSON-LD 170.05 = catalog 179 - 5%",
+      "known": true
+    },
+    {
+      "file": "instar-6ddc90502117.json",
+      "url": "https://www.instar-informatika.hr/mobitel-nothing-phone-3a-lite-677-120hz-8gb-ram-128gb-memorija-5/285813/product/",
+      "shop": "instar",
+      "rule": "knownLdDiscount",
+      "detail": "JSON-LD 312.55 = catalog 329 - 5%",
+      "known": true
+    },
+    {
+      "file": "instar-6fe4f19c66fc.json",
+      "url": "https://www.instar-informatika.hr/mobitel-nothing-phone-3a-677-120hz-12gb-ram-256gb-memorija-5g-b/272005/product/",
+      "shop": "instar",
+      "rule": "knownLdDiscount",
+      "detail": "JSON-LD 432.25 = catalog 455 - 5%",
+      "known": true
+    },
+    {
+      "file": "instar-709c16189f2a.json",
+      "url": "https://www.instar-informatika.hr/mobitel-honor-x5c-plus-674-90hz-4gb-ram-64gb-memorija-blue/288635/product/",
+      "shop": "instar",
+      "rule": "knownLdDiscount",
+      "detail": "JSON-LD 151.05 = catalog 159 - 5%",
+      "known": true
+    },
+    {
+      "file": "instar-75b922a70218.json",
+      "url": "https://www.instar-informatika.hr/mobitel-honor-x5c-plus-674-90hz-4gb-ram-64gb-memorija-black/288634/product/",
+      "shop": "instar",
+      "rule": "knownLdDiscount",
+      "detail": "JSON-LD 151.05 = catalog 159 - 5%",
+      "known": true
+    },
+    {
+      "file": "instar-842604520b7c.json",
+      "url": "https://www.instar-informatika.hr/mobitel-honor-x5c-plus-674-90hz-4gb-ram-128gb-memorija-black/288636/product/",
+      "shop": "instar",
+      "rule": "knownLdDiscount",
+      "detail": "JSON-LD 170.05 = catalog 179 - 5%",
+      "known": true
+    },
+    {
+      "file": "instar-94140daa5074.json",
+      "url": "https://www.instar-informatika.hr/mobitel-xiaomi-redmi-note-17-pro-68-120hz-6gb-ram-256gb-memorije/321992/product/",
+      "shop": "instar",
+      "rule": "knownLdDiscount",
+      "detail": "JSON-LD 379.05 = catalog 399 - 5%",
+      "known": true
+    }
+  ]
+}
