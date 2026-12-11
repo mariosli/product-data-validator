@@ -2,10 +2,12 @@ import { readFile } from "node:fs/promises";
 import { z } from "zod";
 import { Listing, PageSnapshot } from "./schema.js";
 import { checkListing, jsonLdPrice } from "./rules.js";
+import { loadCatalog } from "./catalog.js";
 
 const Labels = z.record(z.string(), z.object({ truePriceEur: z.number().positive(), note: z.string() }).strict());
 const day = process.argv[2];
 if (!day) throw new Error("Usage: npx tsx src/eval.ts <yyyy-mm-dd>");
+const catalog = await loadCatalog(day);
 const labels = Labels.parse(JSON.parse(await readFile(`data/labels/${day}.json`, "utf8")));
 
 // null counts as wrong: a missing price is an error too
@@ -27,7 +29,7 @@ for (const [file, label] of Object.entries(labels)) {
   if (shopWrong) shopErrors++;
 
   // what the rules said
-  const flags = checkListing(listing, snap);
+  const flags = checkListing(listing, snap, catalog[file] ?? null)
   const flagged = flags.length > 0;
 
   if (flagged && hasError) tp++;
