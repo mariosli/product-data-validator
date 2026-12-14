@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-motorola-signature-16gb-512gb-ds-pantone-martini-olive-zlatna/212915",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Motorola",
+    "model": "Signature",
+    "ramGb": 16,
+    "storageGb": 512,
+    "priceEur": 1099,
+    "color": "Martini Olive (zlatna)"
+  },
+  "inputTokens": 4057,
+  "outputTokens": 64,
+  "costUsd": 0.00043770000000000007
+}
