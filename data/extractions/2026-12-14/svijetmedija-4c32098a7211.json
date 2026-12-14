@@ -8,9 +8,9 @@
     "ramGb": 12,
     "storageGb": 256,
     "priceEur": 1119.99,
-    "color": "nebesko plava"
+    "color": "nebesko plavi"
   },
-  "inputTokens": 5493,
-  "outputTokens": 67,
-  "costUsd": 0.0005828000000000001
+  "inputTokens": 4371,
+  "outputTokens": 68,
+  "costUsd": 0.0004711
 }

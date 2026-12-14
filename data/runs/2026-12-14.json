@@ -3,10 +3,11 @@
   "model": "claude-haiku-5-5",
   "snapshots": 48,
   "extracted": 48,
+  "notExtracted": 0,
   "withoutCatalogPrice": 0,
-  "inputTokens": 219208,
-  "outputTokens": 3316,
-  "costUsd": 0.0236,
+  "inputTokens": 195624,
+  "outputTokens": 3602,
+  "costUsd": 0.0214,
   "flagCounts": {},
   "problems": []
 }

@@ -4,13 +4,13 @@
   "model": "claude-haiku-5-5",
   "listing": {
     "brand": "Xiaomi",
-    "model": "17 Ultra",
+    "model": "Xiaomi 17 Ultra",
     "ramGb": 16,
     "storageGb": 512,
     "priceEur": 1545.99,
     "color": "crni"
   },
   "inputTokens": 3345,
-  "outputTokens": 59,
-  "costUsd": 0.000364
+  "outputTokens": 66,
+  "costUsd": 0.0003675
 }

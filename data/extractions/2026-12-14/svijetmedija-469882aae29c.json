@@ -4,13 +4,13 @@
   "model": "claude-haiku-5-5",
   "listing": {
     "brand": "Apple",
-    "model": "iPhone Duo",
+    "model": "iPhone DUO",
     "ramGb": 12,
     "storageGb": 256,
     "priceEur": 2559.99,
     "color": "Star White"
   },
-  "inputTokens": 5106,
+  "inputTokens": 4090,
   "outputTokens": 58,
-  "costUsd": 0.0005396
+  "costUsd": 0.000438
 }
