@@ -1,0 +1,22 @@
+name: probe
+
+on:
+  workflow_dispatch: # manual only
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Can the runner reach the shops?
+        run: |
+          UA="product-data-validator/0.1 (+https://github.com/${{ github.repository }})"
+          for url in https://www.instar-informatika.hr/robots.txt https://www.svijet-medija.hr/robots.txt; do
+            echo "== $url"
+            curl -sS -o /dev/null -A "$UA" -m 20 \
+              -w "status %{http_code}, connect %{time_connect}s, total %{time_total}s, ip %{remote_ip}\n" \
+              "$url" || echo "FAILED (curl exit $?)"
+          done
