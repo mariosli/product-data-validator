@@ -39,6 +39,9 @@ jobs:
       - name: Pick the run day (UTC, same as snapshot.ts)
         run: echo "DAY=$(date -u +%F)" >> "$GITHUB_ENV"
 
+      - name: Start this day's outputs from empty
+        run: rm -rf "data/extractions/$DAY" "data/catalog/$DAY"
+        
       - name: Snapshot product pages
         run: npx tsx src/snapshot.ts
 

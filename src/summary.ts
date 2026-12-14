@@ -21,15 +21,18 @@ const day = process.argv[2];
 if (!day) throw new Error("Usage: npx tsx src/summary.ts <yyyy-mm-dd>");
 
 const catalog = await loadCatalog(day);
+// This run's snapshots define the run. The extractions folder can hold
+// files from an earlier run on the same day, so we never loop over it.
 const snapshots = (await readdir(`data/snapshots/${day}`)).filter((f) => f.endsWith(".json"));
-const files = (await readdir(`data/extractions/${day}`)).filter((f) => f.endsWith(".json"));
-if (files.length === 0) throw new Error(`no extractions for ${day}`);
+if (snapshots.length === 0) throw new Error(`no snapshots for ${day}`);
+const extractedFiles = new Set(await readdir(`data/extractions/${day}`));
 
 const run = {
   day,
   model: "",
   snapshots: snapshots.length,
-  extracted: files.length,
+  extracted: 0,
+  notExtracted: 0,
   withoutCatalogPrice: 0,
   inputTokens: 0,
   outputTokens: 0,
@@ -38,9 +41,14 @@ const run = {
   problems: [] as Problem[],
 };
 
-for (const file of files) {
+for (const file of snapshots) {
+  if (!extractedFiles.has(file)) {
+    run.notExtracted++;
+    continue;
+  }
   const saved = Saved.parse(JSON.parse(await readFile(`data/extractions/${day}/${file}`, "utf8")));
   const snap = PageSnapshot.parse(JSON.parse(await readFile(`data/snapshots/${day}/${file}`, "utf8")));
+  run.extracted++;
   run.model = saved.model;
   run.inputTokens += saved.inputTokens;
   run.outputTokens += saved.outputTokens;
@@ -63,9 +71,9 @@ const fresh = run.problems.filter((p) => !p.known);
 const markdown = [
   `## Run ${day}`,
   "",
-  "| snapshots | extracted | without catalog price | model | input tokens | output tokens | cost USD |",
-  "|---|---|---|---|---|---|---|",
-  `| ${run.snapshots} | ${run.extracted} | ${run.withoutCatalogPrice} | ${run.model} | ${run.inputTokens} | ${run.outputTokens} | ${run.costUsd} |`,
+  "| snapshots | extracted | not extracted | without catalog price | model | input tokens | output tokens | cost USD |",
+  "|---|---|---|---|---|---|---|---|",
+  `| ${run.snapshots} | ${run.extracted} | ${run.notExtracted} | ${run.withoutCatalogPrice} | ${run.model} | ${run.inputTokens} | ${run.outputTokens} | ${run.costUsd} |`,
   "",
   `**New problems: ${fresh.length}**, known patterns: ${run.problems.length - fresh.length}`,
   "",
