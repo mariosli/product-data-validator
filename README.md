@@ -88,9 +88,13 @@ Error analysis (`src/errors.ts`) found two patterns, both caused by the input, n
 | baseline page text | 2026-12-10, hand labels | 20 / 50 | ~$0.05 |
 | + tooltips written into the text as `[info: ...]` | 2026-12-11, catalog labels | 17 / 49 (base-price errors 3 → 0) | $0.0493 |
 | + one prompt rule naming reference prices | 2026-12-11, catalog labels | **0 / 49** (0 / 97 overall) | $0.0508 |
+| same prompt, fresh pages (held-out) | 2026-12-14, catalog labels | **0 / 49** | $0.025 (Instar only) |
 
-Caveats: the prompt rule was tuned on the same day it was measured on, and that day's labels
-come from the catalog. The daily runs since then are the held-out check.
+The prompt rule was tuned on the same day it was first measured on, so I re-checked it on fresh
+pages it had never seen (2026-12-14): **0 / 49 Instar price errors**, although 40 of those 49 pages
+contain the "lowest price in the last 30 days" disclosure that caused 17 of the original errors.
+Svijet Medija had 0 / 48 in that morning's CI run. Caveat: these labels come from the catalog
+(validated against hand labels above). Instar is checked locally because it blocks datacenter IPs.
 
 I did not benchmark a larger model. The errors turned out to be missing information in the input,
 which a larger model could not have seen either. Haiku stays because it measured 0 price errors
