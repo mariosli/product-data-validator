@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-honor-600-lite-66-120hz-8gb-ram-256gb-memorija-5g-sprou/307883/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "HONOR",
+    "model": "Honor 600 Lite",
+    "ramGb": 8,
+    "storageGb": 256,
+    "priceEur": 319,
+    "color": "Sprout Green"
+  },
+  "inputTokens": 4905,
+  "outputTokens": 63,
+  "costUsd": 0.000522
+}

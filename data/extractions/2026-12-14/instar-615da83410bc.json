@@ -1,0 +1,16 @@
+{
+  "url": "https://www.instar-informatika.hr/mobitel-samsung-galaxy-a57-67-120hz-8gb-ram-128gb-memorija-5g-a/307708/product/",
+  "shop": "instar",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy A57 5G",
+    "ramGb": 8,
+    "storageGb": 128,
+    "priceEur": 394.99,
+    "color": "Awesome Lilac"
+  },
+  "inputTokens": 5142,
+  "outputTokens": 66,
+  "costUsd": 0.0005472000000000001
+}
