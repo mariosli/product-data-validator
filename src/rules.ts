@@ -1,5 +1,5 @@
 import type { Listing, PageSnapshot } from "./schema.js";
-import { SHOPS } from "./shops.js";
+import { ALL_SHOPS } from "./shops.js";
 
 // known = an explained, recurring pattern: reported once per shop, not as a new problem
 export type Flag = { rule: string; detail: string; known?: boolean };
@@ -10,7 +10,7 @@ const round2 = (n: number) => Math.round(n * 100) / 100;
 export function checkListing(listing: Listing, snap: PageSnapshot, catalogPrice: number | null): Flag[] {
   const flags: Flag[] = [];
   const jsonLd = snap.jsonLd as any;
-  const shop = SHOPS.find((s) => s.id === snap.shop);
+  const shop = ALL_SHOPS.find((s) => s.id === snap.shop);
   if (!shop) throw new Error(`unknown shop ${snap.shop}`);
 
   // 1. Missing fields: the model looked and found nothing

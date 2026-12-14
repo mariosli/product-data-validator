@@ -8,7 +8,7 @@ export type Shop = {
   linkPattern: string;
 };
 
-export const SHOPS: Shop[] = [
+export const ALL_SHOPS: Shop[] = [
   {
     id: "svijetmedija",
     catalog: {
@@ -40,3 +40,12 @@ export const SHOPS: Shop[] = [
     linkPattern: "/product/",
   },
 ];
+
+// SHOP_IDS=svijetmedija limits a run to some shops. The cloud loop sets it because
+// Instar drops connections from datacenter IPs. Unset = all shops.
+const only = process.env.SHOP_IDS?.split(",").map((s) => s.trim()).filter((s) => s !== "");
+for (const id of only ?? []) {
+  if (!ALL_SHOPS.some((s) => s.id === id)) throw new Error(`SHOP_IDS has unknown shop "${id}"`);
+}
+export const SHOPS = only ? ALL_SHOPS.filter((s) => only.includes(s.id)) : ALL_SHOPS;
+if (SHOPS.length === 0) throw new Error("SHOP_IDS selects no shop");
