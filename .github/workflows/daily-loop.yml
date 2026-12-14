@@ -8,6 +8,7 @@ on:
 # Least privilege: the job may only push commits. Nothing else.
 permissions:
   contents: write
+  issues: write
 
 # Never run two loops at the same time
 concurrency:
@@ -60,3 +61,8 @@ jobs:
           git diff --cached --quiet || git commit -m "Loop run $DAY"
           git pull --rebase
           git push
+
+      - name: Open or update issues
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: npx tsx src/issues.ts "$DAY"
