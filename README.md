@@ -17,7 +17,9 @@ GitHub Actions (cron 05:00 UTC, or manual)
   5. issues.ts         one Issue per new problem, one shared Issue per known pattern
 ```
 
-- **Trigger:** daily cron plus a "Run workflow" button.
+- **Trigger:** daily cron (05:00 UTC) plus a "Run workflow" button. GitHub's scheduler is best
+  effort: the first scheduled run started at 22:06 UTC instead of 05:00, and on 2026-12-15 none had
+  started by noon. A run that never starts raises no error, so this needs its own check (see Limitations).
 - **Kill switch:** the job runs only if the repo variable `LOOP_ENABLED` is `true`.
 - **Budget:** extraction stops at $0.50 per run (`BUDGET_USD`). The CI key lives in its own
   Anthropic workspace with a monthly spend limit of $5.
@@ -125,7 +127,7 @@ and can only return JSON in a fixed schema, and the rules check its output again
 | run | listings | input / output tokens | cost |
 |---|---|---|---|
 | 2026-12-11, local, both shops | 97 | 470,839 / 7,368 | $0.0508 |
-| 2026-12-14, GitHub Actions, Svijet Medija | 48 | 195,624 / 3,602 | $0.0214 |
+| 2026-12-14, GitHub Actions (scheduled), Svijet Medija | 48 | 215,411 / 3,321 | $0.0232 |
 
 About $0.0005 per listing. Input tokens are about 93% of the cost, so trimming page text is the next lever.
 Every run's tokens and cost are in `data/runs/<day>.json` and in the Actions run summary.
@@ -154,7 +156,9 @@ is about 10 hours of checking per week.
 - Public data only. Honest User-Agent with a link to this repo, robots.txt respected,
   3 to 5 seconds between pages, a shop is skipped on 403/429, ~50 to 100 pages per day.
 - Raw page snapshots (shop content) are **not** committed. Public here: hand labels, extractions,
-  catalog prices and run summaries.
+  catalog prices and run summaries. Early history (before 2026-12-10) still contains one day of raw
+  snapshots from 2026-12-07; I removed them from the tree when I decided shop page text should not be
+  republished, and did not rewrite history.
 - No keys in the repo. The Anthropic key is a GitHub Secret, used only by the extraction step.
   The workflow's `GITHUB_TOKEN` can only push commits and write Issues, and expires with the run.
 
@@ -163,8 +167,13 @@ is about 10 hours of checking per week.
 - Labels cover price only, from one day, 60 by hand.
 - The catalog reference is only as good as its selectors. The "systemic failure" Issue and the
   `withoutCatalogPrice` metric are the guards.
-- Next: catalog prices from all category pages, Workload Identity Federation instead of a stored key,
-  closing an Issue with the true price turns it into a new eval case.
+- A scheduled run that GitHub never starts fails silently: no red X, no Issue.
+- Snapshot and catalog prices are two passes a few minutes apart, so a product can move between
+  category pages in between and lose its reference (1 of ~50 per shop on 2026-12-10, 0 since).
+- Next: a heartbeat outside GitHub that alerts when `data/runs/<today>.json` is missing,
+  read card prices in the same category page visit as the links (removes that gap),
+  Workload Identity Federation instead of a stored key, and closing an Issue with the true price
+  turns it into a new eval case.
 
 ## Run it locally
 
