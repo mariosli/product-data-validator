@@ -8,9 +8,9 @@
     "ramGb": 8,
     "storageGb": 512,
     "priceEur": 1469.99,
-    "color": "Crna"
+    "color": "Black"
   },
   "inputTokens": 5307,
-  "outputTokens": 57,
-  "costUsd": 0.0005592
+  "outputTokens": 56,
+  "costUsd": 0.0005587000000000001
 }

@@ -4,13 +4,13 @@
   "model": "claude-haiku-5-5",
   "listing": {
     "brand": "Honor",
-    "model": "600 5G",
+    "model": "Honor 600 5G",
     "ramGb": 8,
     "storageGb": 256,
     "priceEur": 514.99,
     "color": "crni"
   },
   "inputTokens": 3473,
-  "outputTokens": 53,
-  "costUsd": 0.00037380000000000003
+  "outputTokens": 57,
+  "costUsd": 0.00037580000000000003
 }

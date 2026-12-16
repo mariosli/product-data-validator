@@ -8,9 +8,9 @@
     "ramGb": 12,
     "storageGb": 1024,
     "priceEur": 2469.99,
-    "color": "Plava"
+    "color": "Glacier"
   },
   "inputTokens": 5027,
-  "outputTokens": 410,
-  "costUsd": 0.0007077
+  "outputTokens": 63,
+  "costUsd": 0.0005342000000000001
 }

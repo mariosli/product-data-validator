@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-z-fold-8-5g-f971-12gb-512gb-lavanda/215362",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy Z Fold 8 5G",
+    "ramGb": 12,
+    "storageGb": 512,
+    "priceEur": 1679.99,
+    "color": "lavanda"
+  },
+  "inputTokens": 5179,
+  "outputTokens": 68,
+  "costUsd": 0.0005519
+}
