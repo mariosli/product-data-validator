@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-a27-5g-a276-6gb-128gb-dual-sim-plavi/214977",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy A27 5G",
+    "ramGb": 6,
+    "storageGb": 128,
+    "priceEur": 299.99,
+    "color": "plavi"
+  },
+  "inputTokens": 5428,
+  "outputTokens": 61,
+  "costUsd": 0.0005733000000000001
+}
