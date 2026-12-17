@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-18-pro-2tb-burgundy-mjt54sxa/216539",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone 18 Pro",
+    "ramGb": 12,
+    "storageGb": 2048,
+    "priceEur": 3219.99,
+    "color": "Burgundy"
+  },
+  "inputTokens": 5047,
+  "outputTokens": 64,
+  "costUsd": 0.0005367000000000001
+}

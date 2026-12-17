@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-honor-600-lite-5g-8gb-256gb-dual-sim-zeleni/212671",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Honor",
+    "model": "Honor 600 Lite 5G",
+    "ramGb": 8,
+    "storageGb": 256,
+    "priceEur": 328.99,
+    "color": "zeleni"
+  },
+  "inputTokens": 3290,
+  "outputTokens": 63,
+  "costUsd": 0.0003605
+}

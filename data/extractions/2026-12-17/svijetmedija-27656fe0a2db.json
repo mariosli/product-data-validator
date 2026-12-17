@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-motorola-edge-70-12gb-512gb-ds-pantone-lily-pad-zelena-friteza-na-vruci-zrak/218337",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Motorola",
+    "model": "Edge 70",
+    "ramGb": 12,
+    "storageGb": 512,
+    "priceEur": 549,
+    "color": "Lily Pad (zelena)"
+  },
+  "inputTokens": 5623,
+  "outputTokens": 64,
+  "costUsd": 0.0005943000000000001
+}
