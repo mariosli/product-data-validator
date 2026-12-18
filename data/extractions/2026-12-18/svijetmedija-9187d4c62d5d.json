@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-17-512gb-mist-blue-mg6t4sxa/208678",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone 17",
+    "ramGb": 8,
+    "storageGb": 512,
+    "priceEur": 1469.99,
+    "color": "Mist Blue"
+  },
+  "inputTokens": 5319,
+  "outputTokens": 60,
+  "costUsd": 0.0005618999999999999
+}

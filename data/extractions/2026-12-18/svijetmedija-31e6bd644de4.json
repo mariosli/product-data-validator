@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-redmi-a7-pro-4gb-128gb-dual-sim-crni/213492",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Xiaomi",
+    "model": "Redmi A7 Pro",
+    "ramGb": 4,
+    "storageGb": 128,
+    "priceEur": 163.99,
+    "color": "crni"
+  },
+  "inputTokens": 3288,
+  "outputTokens": 62,
+  "costUsd": 0.0003598
+}

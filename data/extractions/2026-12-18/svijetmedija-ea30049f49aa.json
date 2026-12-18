@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-redmi-a7-pro-4gb-64gb-dual-sim-plavi/213496",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Xiaomi",
+    "model": "Redmi A7 Pro",
+    "ramGb": 4,
+    "storageGb": 64,
+    "priceEur": 153.99,
+    "color": "plavi"
+  },
+  "inputTokens": 3215,
+  "outputTokens": 63,
+  "costUsd": 0.000353
+}
