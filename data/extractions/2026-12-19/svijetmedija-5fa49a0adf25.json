@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-17-pro-max-512gb-cosmic-orange-mfyt4sxa/208694",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone 17 Pro Max",
+    "ramGb": 12,
+    "storageGb": 512,
+    "priceEur": 1789.99,
+    "color": "Cosmic Orange"
+  },
+  "inputTokens": 5363,
+  "outputTokens": 68,
+  "costUsd": 0.0005703
+}

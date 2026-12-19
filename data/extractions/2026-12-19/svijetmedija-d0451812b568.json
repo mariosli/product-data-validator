@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-redmi-note-17-5g-6gb-256gb-dual-sim-black/216375",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Xiaomi",
+    "model": "Redmi Note 17 5G",
+    "ramGb": 6,
+    "storageGb": 256,
+    "priceEur": 308.99,
+    "color": "black"
+  },
+  "inputTokens": 3416,
+  "outputTokens": 62,
+  "costUsd": 0.0003726
+}
