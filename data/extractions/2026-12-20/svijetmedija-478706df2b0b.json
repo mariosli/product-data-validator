@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-s26-fe-s741b-8gb-128gb-dual-sim-zeleni/216149",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy S26 FE",
+    "ramGb": 8,
+    "storageGb": 128,
+    "priceEur": 659.99,
+    "color": "zeleni"
+  },
+  "inputTokens": 5214,
+  "outputTokens": 62,
+  "costUsd": 0.0005524
+}
