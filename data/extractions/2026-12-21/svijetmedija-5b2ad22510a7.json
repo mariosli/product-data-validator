@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-17t-5g-12gb-512gb-dual-sim-ljubicasti/214281",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Xiaomi",
+    "model": "17T 5G",
+    "ramGb": 12,
+    "storageGb": 512,
+    "priceEur": 648.99,
+    "color": "ljubičasti"
+  },
+  "inputTokens": 3286,
+  "outputTokens": 61,
+  "costUsd": 0.0003591
+}

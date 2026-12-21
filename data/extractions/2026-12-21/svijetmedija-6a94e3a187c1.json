@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-s25-edge-s937b-12gb-256gb-dual-sim-silver/208418",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy S25 Edge",
+    "ramGb": 12,
+    "storageGb": 256,
+    "priceEur": 789.99,
+    "color": "Srebrna"
+  },
+  "inputTokens": 5247,
+  "outputTokens": 64,
+  "costUsd": 0.0005567
+}

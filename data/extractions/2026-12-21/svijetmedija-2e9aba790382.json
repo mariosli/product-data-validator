@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-13-8gb-256gb-dual-sim-crni/114968",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 13",
+    "ramGb": 8,
+    "storageGb": 256,
+    "priceEur": 649,
+    "color": "Crna"
+  },
+  "inputTokens": 5003,
+  "outputTokens": 61,
+  "costUsd": 0.0005308
+}

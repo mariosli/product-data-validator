@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-a37-5g-a376b-6gb-128gb-dual-sim-sivi/212731",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy A37 5G",
+    "ramGb": 6,
+    "storageGb": 128,
+    "priceEur": 442.99,
+    "color": "Siva"
+  },
+  "inputTokens": 5172,
+  "outputTokens": 61,
+  "costUsd": 0.0005477
+}

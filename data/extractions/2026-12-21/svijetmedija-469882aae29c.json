@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-duo-256gb-star-white-mk2d4sxa/217337",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone Duo",
+    "ramGb": 12,
+    "storageGb": 256,
+    "priceEur": 2559.99,
+    "color": "Star White"
+  },
+  "inputTokens": 5106,
+  "outputTokens": 263,
+  "costUsd": 0.0006421
+}
