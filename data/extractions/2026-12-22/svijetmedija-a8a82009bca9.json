@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-z-fold-8-ultra-5g-f976-12gb-256gb-ljubicasta-sjena/215365",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy Z Fold 8 Ultra 5G",
+    "ramGb": 12,
+    "storageGb": 256,
+    "priceEur": 1679.99,
+    "color": "ljubičasta sjena"
+  },
+  "inputTokens": 5287,
+  "outputTokens": 78,
+  "costUsd": 0.0005677000000000001
+}
