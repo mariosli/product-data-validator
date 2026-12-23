@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-motorola-edge-60-pro-8gb-256gb-ds-pantone-shadow-green/215894",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Motorola",
+    "model": "Edge 60 Pro",
+    "ramGb": 8,
+    "storageGb": 256,
+    "priceEur": 399,
+    "color": "Shadow (green)"
+  },
+  "inputTokens": 5023,
+  "outputTokens": 64,
+  "costUsd": 0.0005342999999999999
+}

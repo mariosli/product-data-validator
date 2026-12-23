@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-redmi-note-15-pro-5g-8gb-512gb-dual-sim-glacier-blue/211027",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Xiaomi",
+    "model": "Redmi Note 15 Pro 5G",
+    "ramGb": 8,
+    "storageGb": 512,
+    "priceEur": 462.99,
+    "color": "glacier blue"
+  },
+  "inputTokens": 3489,
+  "outputTokens": 70,
+  "costUsd": 0.0003839
+}

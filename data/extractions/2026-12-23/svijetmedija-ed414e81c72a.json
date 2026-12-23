@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-honor-x5c-plus-4gb-64gb-lte-dual-sim-midnight-black/211241",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Honor",
+    "model": "X5c Plus",
+    "ramGb": 4,
+    "storageGb": 64,
+    "priceEur": 163.99,
+    "color": "Midnight Black"
+  },
+  "inputTokens": 3226,
+  "outputTokens": 59,
+  "costUsd": 0.00035210000000000005
+}

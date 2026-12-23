@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-air-256gb-light-gold-mg2n4sxa/208704",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone Air",
+    "ramGb": 12,
+    "storageGb": 256,
+    "priceEur": 1089.99,
+    "color": "Light Gold"
+  },
+  "inputTokens": 5138,
+  "outputTokens": 59,
+  "costUsd": 0.0005433
+}
