@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-a18-a185-4gb-128gb-dual-sim-crni/216749",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy A18 A185",
+    "ramGb": 4,
+    "storageGb": 128,
+    "priceEur": 229.99,
+    "color": "crni"
+  },
+  "inputTokens": 5278,
+  "outputTokens": 60,
+  "costUsd": 0.0005578000000000001
+}

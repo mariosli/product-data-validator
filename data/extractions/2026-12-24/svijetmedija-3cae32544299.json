@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-motorola-edge-70-12gb-512gb-ds-pantone-gadget-grey-siva/209917",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Motorola",
+    "model": "Edge 70",
+    "ramGb": 12,
+    "storageGb": 512,
+    "priceEur": 549,
+    "color": "Gadget Grey (siva)"
+  },
+  "inputTokens": 5978,
+  "outputTokens": 64,
+  "costUsd": 0.0006298
+}
