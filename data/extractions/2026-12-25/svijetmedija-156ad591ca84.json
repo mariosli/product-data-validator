@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-s26-s942b-12gb-256gb-dual-sim-crni/212002",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy S26",
+    "ramGb": 12,
+    "storageGb": 256,
+    "priceEur": 869.99,
+    "color": "Crna"
+  },
+  "inputTokens": 5386,
+  "outputTokens": 58,
+  "costUsd": 0.0005676
+}

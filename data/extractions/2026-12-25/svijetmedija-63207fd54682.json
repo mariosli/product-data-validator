@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-motorola-moto-g53-5g-4gb-128gb-ds-esim-ink-blue-plavi/217653",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Motorola",
+    "model": "Moto G53 5G",
+    "ramGb": 4,
+    "storageGb": 128,
+    "priceEur": 149,
+    "color": "Ink Blue plavi"
+  },
+  "inputTokens": 3690,
+  "outputTokens": 65,
+  "costUsd": 0.0004015
+}
