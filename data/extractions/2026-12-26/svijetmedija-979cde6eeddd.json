@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-s26-ultra-s948b-12gb-256gb-dual-sim-crni/212018",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy S26 Ultra",
+    "ramGb": 12,
+    "storageGb": 256,
+    "priceEur": 1449,
+    "color": "crni"
+  },
+  "inputTokens": 4410,
+  "outputTokens": 63,
+  "costUsd": 0.0004725
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-motorola-edge-70-fusion-12gb-256gb-ds-pantone-silhouette-crni/212910",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Motorola",
+    "model": "Edge 70 Fusion",
+    "ramGb": 12,
+    "storageGb": 256,
+    "priceEur": 499,
+    "color": "crni"
+  },
+  "inputTokens": 3873,
+  "outputTokens": 60,
+  "costUsd": 0.0004173
+}

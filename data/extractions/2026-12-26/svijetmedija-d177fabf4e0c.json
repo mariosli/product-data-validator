@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-apple-iphone-18-pro-max-2tb-silver-mjy34sxa/216554",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Apple",
+    "model": "iPhone 18 Pro Max",
+    "ramGb": 12,
+    "storageGb": 2048,
+    "priceEur": 3459.99,
+    "color": "Silver"
+  },
+  "inputTokens": 4075,
+  "outputTokens": 64,
+  "costUsd": 0.0004395
+}
