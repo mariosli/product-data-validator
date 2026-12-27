@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-s26-fe-s741b-8gb-256gb-dual-sim-crni/216148",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Samsung",
+    "model": "Galaxy S26 FE",
+    "ramGb": 8,
+    "storageGb": 256,
+    "priceEur": 759.99,
+    "color": "crni"
+  },
+  "inputTokens": 5206,
+  "outputTokens": 60,
+  "costUsd": 0.0005506
+}
