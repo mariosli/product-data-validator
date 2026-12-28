@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-honor-magic-8-lite-8gb-512gb-dual-sim-forest-green/210949",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Honor",
+    "model": "Magic 8 Lite 5G",
+    "ramGb": 8,
+    "storageGb": 512,
+    "priceEur": 514.99,
+    "color": "Forest Green"
+  },
+  "inputTokens": 3502,
+  "outputTokens": 64,
+  "costUsd": 0.0003822
+}

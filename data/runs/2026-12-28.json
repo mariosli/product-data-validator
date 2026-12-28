@@ -1,0 +1,24 @@
+{
+  "day": "2026-12-28",
+  "model": "claude-haiku-5-5",
+  "snapshots": 48,
+  "extracted": 48,
+  "notExtracted": 0,
+  "withoutCatalogPrice": 0,
+  "inputTokens": 198370,
+  "outputTokens": 3767,
+  "costUsd": 0.0217,
+  "flagCounts": {
+    "modelVsCatalog": 1
+  },
+  "problems": [
+    {
+      "file": "svijetmedija-a5683ad4ce10.json",
+      "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-honor-x5c-plus-4gb-128gb-lte-dual-sim-midnight-black/211243",
+      "shop": "svijetmedija",
+      "rule": "modelVsCatalog",
+      "detail": "extracted 177.5, catalog 182.99",
+      "known": false
+    }
+  ]
+}

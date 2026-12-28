@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-15-12gb-512gb-dual-sim-green/130087",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 15",
+    "ramGb": 12,
+    "storageGb": 512,
+    "priceEur": 819.99,
+    "color": "green"
+  },
+  "inputTokens": 3592,
+  "outputTokens": 59,
+  "costUsd": 0.00038870000000000007
+}
