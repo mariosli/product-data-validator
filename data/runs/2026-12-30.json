@@ -1,0 +1,13 @@
+{
+  "day": "2026-12-30",
+  "model": "claude-haiku-5-5",
+  "snapshots": 47,
+  "extracted": 47,
+  "notExtracted": 0,
+  "withoutCatalogPrice": 0,
+  "inputTokens": 214444,
+  "outputTokens": 3487,
+  "costUsd": 0.0232,
+  "flagCounts": {},
+  "problems": []
+}
