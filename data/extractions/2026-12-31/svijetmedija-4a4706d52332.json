@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-xiaomi-15t-pro-5g-12gb-512gb-dual-sim-crni/211361",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Xiaomi",
+    "model": "15T Pro 5G",
+    "ramGb": 12,
+    "storageGb": 512,
+    "priceEur": 749.99,
+    "color": "Crna"
+  },
+  "inputTokens": 3333,
+  "outputTokens": 61,
+  "costUsd": 0.0003638
+}

@@ -1,0 +1,32 @@
+{
+  "day": "2026-12-31",
+  "model": "claude-haiku-5-5",
+  "snapshots": 47,
+  "extracted": 47,
+  "notExtracted": 0,
+  "withoutCatalogPrice": 0,
+  "inputTokens": 211129,
+  "outputTokens": 3609,
+  "costUsd": 0.0229,
+  "flagCounts": {
+    "modelVsCatalog": 2
+  },
+  "problems": [
+    {
+      "file": "svijetmedija-8a171b97624f.json",
+      "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-motorola-edge-70-12gb-512gb-ds-pantone-lily-pad-zelena/209916",
+      "shop": "svijetmedija",
+      "rule": "modelVsCatalog",
+      "detail": "extracted 776.03, catalog 799",
+      "known": false
+    },
+    {
+      "file": "svijetmedija-9d185ade4247.json",
+      "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-samsung-galaxy-z-flip-8-5g-f776-12gb-512gb-grafitna/215358",
+      "shop": "svijetmedija",
+      "rule": "modelVsCatalog",
+      "detail": "extracted 1374.99, catalog 1499.99",
+      "known": false
+    }
+  ]
+}
