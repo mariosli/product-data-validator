@@ -1,0 +1,16 @@
+{
+  "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-honor-600-5g-8gb-256gb-dual-sim-narancasti/213816",
+  "shop": "svijetmedija",
+  "model": "claude-haiku-5-5",
+  "listing": {
+    "brand": "Honor",
+    "model": "600 5G",
+    "ramGb": 8,
+    "storageGb": 256,
+    "priceEur": 514.99,
+    "color": "narančasta"
+  },
+  "inputTokens": 3483,
+  "outputTokens": 55,
+  "costUsd": 0.00037580000000000003
+}
