@@ -1,0 +1,32 @@
+{
+  "day": "2027-01-02",
+  "model": "claude-haiku-5-5",
+  "snapshots": 47,
+  "extracted": 47,
+  "notExtracted": 0,
+  "withoutCatalogPrice": 0,
+  "inputTokens": 211479,
+  "outputTokens": 3808,
+  "costUsd": 0.0231,
+  "flagCounts": {
+    "modelVsCatalog": 2
+  },
+  "problems": [
+    {
+      "file": "svijetmedija-103b55e2aee6.json",
+      "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-motorola-edge-70-12gb-512gb-ds-pantone-bronze-green-broncano-zelena/209918",
+      "shop": "svijetmedija",
+      "rule": "modelVsCatalog",
+      "detail": "extracted 776.03, catalog 799",
+      "known": false
+    },
+    {
+      "file": "svijetmedija-8a171b97624f.json",
+      "url": "https://www.svijet-medija.hr/art/mobitel-smartphone-motorola-edge-70-12gb-512gb-ds-pantone-lily-pad-zelena/209916",
+      "shop": "svijetmedija",
+      "rule": "modelVsCatalog",
+      "detail": "extracted 776.03, catalog 799",
+      "known": false
+    }
+  ]
+}
